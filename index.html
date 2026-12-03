@@ -873,6 +873,24 @@
     #work .session:not(.compact) > ol{grid-template-columns:repeat(2,minmax(0,1fr)) !important;}
     #work .session:not(.compact) > ol > li:first-child,#work .session:not(.compact) > ol > li.zh:nth-child(2){grid-row:auto;}
   }
+  /* identity plates as quiet section backgrounds — one focal shape each, framed off the reading area */
+  .services,.profile{position:relative;isolation:isolate;overflow:hidden;}
+  .services::before,.profile::before{content:"";position:absolute;z-index:-1;pointer-events:none;background-repeat:no-repeat;background-size:100% 100%;mix-blend-mode:screen;}
+  /* Services: the gold emblem (src 1600x1200, centre 804,824, Ø≈430) sized ~0.9× section height, centred at 90% / 50% so it bleeds off the right edge */
+  .services::before{width:1600px;height:1200px;left:calc(90% - 804px);top:calc(50% - 824px);transform-origin:804px 824px;
+    background-image:url(assets/identity/a8-identity-system.webp);opacity:.13;
+    -webkit-mask:radial-gradient(circle at 804px 824px,#000 0 205px,transparent 290px);mask:radial-gradient(circle at 804px 824px,#000 0 205px,transparent 290px);}
+  /* About: the face + ears (src 1200x1600, centre 597,583, ~985x751) at ~1.15× section height, centred at 88% / 50%, ears bleeding off */
+  .profile::before{width:1200px;height:1600px;left:calc(88% - 597px);top:calc(50% - 583px);transform-origin:597px 583px;transform:scale(.69);
+    background-image:url(assets/identity/a8-poster-2026-working.webp);opacity:.2;filter:grayscale(.3);
+    -webkit-mask:radial-gradient(ellipse 540px 360px at 597px 600px,#000 45%,transparent 100%);mask:radial-gradient(ellipse 540px 360px at 597px 600px,#000 45%,transparent 100%);}
+  .profile .detail,.profile .people{text-shadow:0 1px 14px rgba(0,0,0,.85);}
+  @media(prefers-reduced-motion:no-preference){.services::before{animation:plateDrift 40s ease-in-out infinite alternate;}}
+  @keyframes plateDrift{to{translate:-14px 10px;}}
+  @media(max-width:900px){
+    .services::before{left:calc(78% - 804px);top:calc(90% - 824px);transform:scale(.6);opacity:.12;}
+    .profile::before{left:calc(84% - 597px);top:calc(84% - 583px);transform:scale(.42);opacity:.13;}
+  }
 </style>
 </head>
 <body>
