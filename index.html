@@ -932,6 +932,34 @@
   }}
   @media(max-width:600px){.profile .lede.verse{font-size:18.5px;}.profile .verse .ln.in{padding-left:1.1em;}}
   @keyframes lnIn{from{opacity:0;transform:translateY(8px);}to{opacity:1;transform:none;}}
+  /* chapter tones: repeated elements share one colour per chapter and blend in layers */
+  #project-eric-leo,#project-wing,#project-chantal-camus,#project-zekiizo{--tone:var(--a8-green,#30A000);}
+  #project-wuthering-waves,#project-mr-love,#project-idle-huntress,#project-ash-valley{--tone:var(--a8-yellow,#F0E000);}
+  #project-qi-xia{--tone:var(--a8-pink,#F04060);}
+  /* identity fragments: duotone in the chapter colour + offset ghost layer */
+  #work .group-head::after{background-color:var(--gh);background-blend-mode:luminosity;mix-blend-mode:screen;opacity:.62;}
+  #work .group-head .en::after,#work .group-head .zh::after{content:none;}
+  #work .group-head .en,#work .group-head .zh{-webkit-text-stroke:1px rgba(236,232,224,.42);text-shadow:3px 3px 0 color-mix(in srgb,var(--gh) 13%,transparent);}
+  /* vinyl label + ring pick up the tone */
+  #work .track-list .thumb:not(.ph)::before{background:radial-gradient(circle,var(--tone,var(--accent)) 0 9%,#111 9.5% 11%,transparent 11.5%),radial-gradient(circle at 35% 30%,rgba(255,255,255,.10),transparent 55%),repeating-radial-gradient(circle,#161615 0 2px,#2e2e2b 2.5px 4px),#161615;
+    box-shadow:inset 0 0 0 1px rgba(255,255,255,.14),0 0 0 1px rgba(0,0,0,.6),0 0 22px -6px color-mix(in srgb,var(--tone,var(--accent)) 55%,transparent);}
+  /* covers: hover lifts saturation and adds a tone wash + glow */
+  #work .session > ol .thumb{position:relative;}
+  #work .track-list .thumb::after{display:block !important;content:"";position:absolute;inset:0;z-index:2;pointer-events:none;border-radius:2px;
+    background:linear-gradient(160deg,color-mix(in srgb,var(--tone,var(--accent)) 30%,transparent),transparent 55%);mix-blend-mode:color;opacity:.55;transition:opacity .6s ease;}
+  #work .track-list a:hover .thumb::after,#work .track-list a:focus-visible .thumb::after{opacity:0;}
+  #work .session > ol a:hover .thumb img{box-shadow:0 10px 30px -12px color-mix(in srgb,var(--tone,var(--accent)) 70%,transparent),6px 0 18px rgba(0,0,0,.45);}
+  #work .session > ol a:hover .t-title,#work .session > ol a:hover .reel-title{color:var(--tone,var(--accent));}
+  #work .track-list a::before{background:var(--tone,var(--accent));}
+  #work .session .credit b{color:var(--text);}
+  #work .session .credit{color:var(--tone,var(--accent));}
+  /* session divider takes a short tone tick */
+  #work .project-grid .session{position:relative;}
+  #work .project-grid .session::before{content:"";position:absolute;top:-1px;left:0;width:28px;height:1px;background:var(--tone,transparent);opacity:.9;}
+  #work .project-grid .group-head + .session::before{display:none;}
+  /* hero speakers and section plates share a soft colour bloom */
+  .services::after{content:"";position:absolute;z-index:-1;right:-8%;top:10%;width:40%;height:80%;pointer-events:none;background:radial-gradient(closest-side,rgba(240,224,0,.08),transparent);mix-blend-mode:screen;}
+  .profile::after{content:"";position:absolute;z-index:-1;right:6%;top:22%;width:30%;height:56%;pointer-events:none;background:radial-gradient(closest-side,rgba(240,64,96,.09),transparent);mix-blend-mode:screen;}
 </style>
 </head>
 <body>
