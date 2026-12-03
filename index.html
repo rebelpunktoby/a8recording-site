@@ -705,6 +705,27 @@
   }
   #project-qi-xia .track-list .thumb{width:88px;height:88px;}
   #project-qi-xia .track-list .t-genre{padding-left:128px !important;margin-top:-34px;}
+  /* motion v2: the panel as live studio gear */
+  .tc{position:absolute;top:14px;right:16px;display:flex;align-items:center;gap:8px;font-family:var(--mono);font-size:10.5px;letter-spacing:.14em;color:var(--muted);font-variant-numeric:tabular-nums;}
+  .tc .r{width:6px;height:6px;border-radius:50%;background:#E8344E;box-shadow:0 0 8px rgba(232,52,78,.6);}
+  .tc b{font-weight:400;color:var(--text);}
+  .a8-ways span::after{transform-origin:left center;}
+  .a8-tile.cone i{transform-origin:center;}
+  .a8-tile.rings i{transform-origin:center;}
+  @media(prefers-reduced-motion:no-preference){
+    .a8-tile.cone i{animation:woof 1.333s cubic-bezier(.3,0,.2,1) infinite;}
+    .a8-tile.rings i{animation:groove 2.667s ease-in-out infinite;}
+    .a8-ways span::after{animation:vu 2.4s ease-in-out infinite;animation-delay:calc(var(--d,0) * -.6s);}
+    .a8-ways span:nth-child(2){--d:1}.a8-ways span:nth-child(3){--d:2}.a8-ways span:nth-child(4){--d:3}
+    .tc .r{animation:recPulse 1.8s ease-in-out infinite;}
+    @supports (animation-timeline:view()){
+      .project-grid .session{animation:cardIn linear both;animation-timeline:view();animation-range:entry 0% entry 55%;}
+    }
+  }
+  @keyframes woof{0%{transform:scale(1);}6%{transform:scale(1.045);}30%{transform:scale(.995);}55%,100%{transform:scale(1);}}
+  @keyframes groove{0%,100%{filter:brightness(1);}50%{filter:brightness(1.25);}}
+  @keyframes vu{0%,100%{transform:scaleX(1);}18%{transform:scaleX(.62);}34%{transform:scaleX(.9);}52%{transform:scaleX(.48);}70%{transform:scaleX(.96);}86%{transform:scaleX(.7);}}
+  @keyframes cardIn{from{opacity:0;transform:translateY(22px);}to{opacity:1;transform:none;}}
 </style>
 </head>
 <body>
@@ -758,6 +779,7 @@
     </div>
       <a class="hero-listen" href="#work"><span class="en">Explore the work</span><span class="zh" hidden>探索作品</span> <span aria-hidden="true">↘</span></a>
     </div><div class="signal-art" role="img" aria-label="A8 Recording Studio logo">
+    <span class="tc" aria-hidden="true"><span class="r"></span>REC <b id="tc">00:00:00:00</b></span>
     <div class="a8-mark" aria-hidden="true">
       <span class="a8-tile cone"><i></i></span><span class="a8-tile rings"><i></i></span>
       <span class="a8-word">A8 RECORDING</span><span class="a8-word r">STUDIO</span>
@@ -1158,6 +1180,9 @@
     });
     toggle.dataset.lang = 'en';
     document.getElementById('year').textContent = new Date().getFullYear();
+    (function(){var el=document.getElementById('tc');if(!el||matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+      var t0=performance.now(),p=function(n){return(n<10?'0':'')+n};
+      (function f(now){var s=(now-t0)/1000,fr=Math.floor((s%1)*24),S=Math.floor(s);el.textContent=p(Math.floor(S/3600))+':'+p(Math.floor(S/60)%60)+':'+p(S%60)+':'+p(fr);requestAnimationFrame(f);})(t0);})();
 
     // WORK FILTER LOGIC
     var filterBar = document.getElementById('workFilters');
