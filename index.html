@@ -918,6 +918,20 @@
   .nav-wave path.rm{opacity:1;}
   .scope .w1 path.pk{opacity:.28;}
   .scope .w1 path.rm{opacity:.75;}
+  /* About as verse */
+  .profile .verse .ln{display:block;}
+  .profile .verse .ln.in{padding-left:1.4em;}
+  .profile .verse .gap{display:block;height:.9em;}
+  .profile .lede.verse{font-size:clamp(21px,2vw,26px);line-height:1.42;letter-spacing:-.005em;max-width:none;}
+  .profile .lede.verse .ln:first-child{font-family:var(--display,'Anton'),sans-serif;font-size:1.5em;line-height:1.05;letter-spacing:.01em;margin-bottom:.25em;color:var(--text);}
+  .profile .detail.verse{font-size:15.5px;line-height:1.85;max-width:none;}
+  .profile .detail.verse .ln:not(.in){color:#D9D4DD;}
+  .profile .zh.verse{letter-spacing:.04em;}
+  @media(prefers-reduced-motion:no-preference){@supports (animation-timeline:view()){
+    .profile .verse .ln{animation:lnIn linear both;animation-timeline:view();animation-range:entry 10% entry 70%;}
+  }}
+  @media(max-width:600px){.profile .lede.verse{font-size:18.5px;}.profile .verse .ln.in{padding-left:1.1em;}}
+  @keyframes lnIn{from{opacity:0;transform:translateY(8px);}to{opacity:1;transform:none;}}
 </style>
 </head>
 <body>
@@ -1333,10 +1347,10 @@
 <section class="profile" id="about" aria-labelledby="aboutHeading">
   <div class="wrap">
     <h2 class="section-label" id="aboutHeading"><span class="en">About</span><span class="zh" hidden>關於 A8</span></h2>
-    <p class="en lede">A8 Recording is a production house and songwriting label built to balance mainstream appeal with experimental sound. Founded in New York, we now write, produce, and score across borders.</p>
-    <p class="en detail">Full studio production — from the first demo to final master — paired with original songwriting and industry-standard engineering for international release, broadcast, and screen. Rooted in jazz and composition training from The New School, A8 moves between chart-ready hooks and avant-garde records, and into interactive scoring for games.</p>
-    <p class="zh lede" hidden>A8 Recording NYC 是一間在主流吸引力與實驗聲響之間取得平衡的音樂製作廠牌與詞曲創作工作室。發跡於紐約，如今作品跨越國界與領域。</p>
-    <p class="zh detail" hidden>我們提供從Demo錄音到最終母帶工程的完整錄音室製作，結合原創詞曲與創作，為國際串流、廣播與影視市場量身打造。團隊承 The New School 的爵士與作曲專業背景，作品游走於商業金曲與前衛實驗之間，並延伸至遊戲互動配樂。</p>
+    <p class="en lede verse"><span class="ln">A8 Recording</span><span class="ln">is a production house</span><span class="ln in">and a songwriting label —</span><span class="ln">somewhere between the chart</span><span class="ln in">and the experiment.</span><span class="gap"></span><span class="ln">Founded in New York.</span><span class="ln">Now writing, producing and scoring</span><span class="ln in">across borders.</span></p>
+    <p class="en detail verse"><span class="ln">From the first demo</span><span class="ln in">to the final master —</span><span class="ln">original songwriting, studio production,</span><span class="ln">engineered for release, broadcast and screen.</span><span class="gap"></span><span class="ln">Rooted in jazz and composition</span><span class="ln in">at The New School.</span><span class="ln">Moving between chart-ready hooks</span><span class="ln in">and avant-garde records,</span><span class="ln">and out into interactive scores for games.</span></p>
+    <p class="zh lede verse" hidden><span class="ln">A8 Recording</span><span class="ln">是音樂製作廠牌，</span><span class="ln in">也是詞曲創作工作室——</span><span class="ln">站在主流</span><span class="ln in">與實驗之間。</span><span class="gap"></span><span class="ln">起於紐約，</span><span class="ln">如今在國界之外</span><span class="ln in">寫歌、製作、配樂。</span></p>
+    <p class="zh detail verse" hidden><span class="ln">從第一版 demo</span><span class="ln in">到最終母帶——</span><span class="ln">原創詞曲、錄音室製作，</span><span class="ln">為發行、廣播與影視而做。</span><span class="gap"></span><span class="ln">根在爵士與作曲，</span><span class="ln in">來自 The New School。</span><span class="ln">在流行的鉤子</span><span class="ln in">與前衛的唱片之間來回，</span><span class="ln">也走進遊戲的互動配樂。</span></p>
     <div class="people">
       <p><span class="who">Toby Hysan</span><span class="p-role en">Founder · Director · Producer</span><span class="p-role zh" hidden>創辦人 · 總監 · 製作人</span><a href="https://oceanmountainlai.art/" target="_blank" rel="noopener">OceanMountain ↗</a></p>
       <p><span class="who">Wing</span><span class="p-role en">In-house Producer · Game &amp; Screen</span><span class="p-role zh" hidden>駐廠製作人 · 遊戲與影視</span></p>
