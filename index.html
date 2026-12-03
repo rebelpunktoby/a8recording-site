@@ -752,6 +752,127 @@
   .nav-wave path{fill:none;stroke:var(--accent);stroke-width:1.2;vector-effect:non-scaling-stroke;stroke-linejoin:round;opacity:.75;}
   .nw-amp{transform-origin:0 10px;transform:scaleY(var(--amp,.22));}
   @media(max-width:380px){.nav-wave{width:56px;}}
+  /* ===== Works v2 concept: liner-notes index ===== */
+  #work .project-grid{display:block;}
+  #work .group-head{margin:64px 0 0;font-size:11px;}
+  #work .group-head:first-child{margin-top:8px;}
+  #work .project-grid .session{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2.15fr);column-gap:64px;row-gap:0;align-items:start;
+    padding:40px 0 44px !important;background:none;border:0;border-top:1px solid var(--panel-line);border-radius:0;}
+  #work .project-grid .group-head + .session{border-top:0;}
+  #work .session-head{grid-column:1;grid-row:1 / span 3;margin:0;align-self:start;}
+  #work .artist-name{font-size:clamp(34px,3.4vw,52px);line-height:.98;letter-spacing:.01em;margin-bottom:14px;}
+  #work .artist-name .cjk-alt{display:block;font-size:14px;margin:8px 0 0;letter-spacing:.06em;}
+  #work .genre-tag{display:block;font-size:11px;line-height:1.6;}
+  #work .credit{display:block;margin-top:12px;}
+  #work .session > .standout{grid-column:2;max-width:56ch;margin:4px 0 26px;font-size:15px;}
+  /* tiles */
+  #work .session > ol{grid-column:2;display:grid !important;grid-template-columns:repeat(auto-fill,minmax(168px,1fr));gap:26px 26px;margin:0;}
+  #work .session > ol > li[hidden]{display:none !important;}
+  #work .session > ol > li{min-width:0;}
+  #work .session > ol *{white-space:normal;overflow-wrap:anywhere;}
+  #work .track-list a,#work .reel-list a{display:flex !important;flex-direction:column;align-items:stretch;gap:0;padding:0 !important;border:0 !important;background:none !important;height:100%;}
+  #work .track-list a:hover,#work .reel-list a:hover{padding:0 !important;background:none !important;}
+  #work .idx,#work .r-idx{display:none !important;}
+  #work .session > ol .thumb{display:block;width:100% !important;height:auto !important;aspect-ratio:1;margin:0 0 12px;border-radius:2px;overflow:hidden;position:relative;background:#1d1d1b;flex:none !important;order:0 !important;}
+  #work .session > .reel-list .thumb{aspect-ratio:16/10;}
+  #work .session > .reel-list > li:only-child,#work .session > .reel-list > li.en:first-child:nth-last-child(2){grid-column:span 2;}
+  #work .reel-list a:not(:has(.thumb))::before{content:"";display:block;flex:none;height:0;padding-top:62.5%;margin-bottom:12px;border-radius:2px;background:repeating-linear-gradient(135deg,#1b1b19 0 6px,#212120 6px 12px);box-shadow:inset 0 0 0 1px rgba(255,255,255,.06);}
+  #work .album-row .t-genre,#work .track-list li:first-child .t-genre{margin-top:4px !important;}
+  #work #project-qi-xia .track-list .t-genre{padding:0 !important;margin:4px 0 0 !important;}
+  #work #project-qi-xia .track-list .thumb{aspect-ratio:1;}
+  #work .session > ol .thumb img{width:100%;height:100%;object-fit:cover;filter:saturate(.55) brightness(.82);transition:filter .5s ease,transform .8s cubic-bezier(.2,.7,.2,1);}
+  #work .session > ol a:hover .thumb img,#work .session > ol a:focus-visible .thumb img{filter:none;transform:scale(1.04);}
+  #work .track-list .thumb::after{content:"";position:absolute;inset:0;box-shadow:inset 0 0 0 1px rgba(255,255,255,.06);pointer-events:none;}
+  #work .session > ol .thumb.ph{background:repeating-linear-gradient(135deg,#1d1d1b 0 6px,#232321 6px 12px);}
+  #work .t-title,#work .reel-title{font-size:14px;font-weight:700;line-height:1.3;display:block;}
+  #work .reel-main{display:block;}
+  #work .t-genre,#work .t-extra,#work .reel-meta{display:block;padding:0 !important;margin:4px 0 0 !important;font-family:var(--mono);font-size:10.5px;line-height:1.5;color:var(--muted);flex:none;min-width:0;}
+  #work .t-extra{color:var(--muted-dim,#7a7a74);}
+  #work .reel-title .r-cn,#work .reel-title .r-en{display:block;margin:2px 0 0;font-size:12px;}
+  #work .session > ol .play{order:-1;position:absolute;opacity:0;}
+  #work .session > ol a{position:relative;}
+  #work .track-list a::before{content:"▸";position:absolute;z-index:2;top:10px;left:10px;width:26px;height:26px;display:grid;place-items:center;border-radius:50%;background:var(--accent);color:#111;font-size:11px;opacity:0;transform:scale(.8);transition:.3s ease;}
+  #work .track-list a:hover::before,#work .track-list a:focus-visible::before{opacity:1;transform:none;}
+  #work .session > ol a:hover .t-title,#work .session > ol a:hover .reel-title{color:var(--accent);}
+  /* Qi Xia + single-item rows keep tiles at a sensible size */
+  #project-qi-xia .session > ol,#work #project-qi-xia > ol{grid-template-columns:repeat(auto-fill,minmax(168px,220px));}
+  #work #project-qi-xia{display:grid !important;}
+  #work #project-qi-xia .track-list{grid-row:auto !important;align-self:start !important;}
+  #work #project-qi-xia .track-list .thumb{width:100% !important;height:auto !important;}
+  @media(max-width:900px){
+    #work .project-grid .session{grid-template-columns:1fr;padding:32px 0 36px !important;}
+    #work .session-head{grid-row:auto;position:static;margin-bottom:14px;}
+    #work .session > .standout,#work .session > ol{grid-column:1;}
+    #work .session > ol{grid-template-columns:repeat(2,minmax(0,1fr));gap:20px 14px;}
+    #work .group-head{margin-top:44px;}
+  }
+  /* ===== rhythm: chapters + mixed widths ===== */
+  #work .project-grid{display:grid !important;grid-template-columns:repeat(6,minmax(0,1fr));column-gap:48px;}
+  #work .project-grid > *{grid-column:1 / -1;}
+  #work #project-wing,#work #project-chantal-camus{grid-column:span 3;}
+  #work #project-mr-love,#work #project-idle-huntress,#work #project-ash-valley{grid-column:span 2;}
+  #work .project-grid .session.compact{display:block !important;}
+  #work .session.compact .session-head{margin-bottom:16px;}
+  #work .session.compact .artist-name{font-size:clamp(28px,2.4vw,38px);}
+  #work .session.compact > .standout{font-size:14px;margin-bottom:22px;}
+  #work .session.compact > ol{grid-template-columns:repeat(auto-fill,minmax(120px,1fr)) !important;}
+  #work .session.compact > .reel-list > li{grid-column:auto !important;}
+  #work .session.compact > .reel-list > li:only-child,#work .session.compact > .reel-list > li.en:first-child:nth-last-child(2){grid-column:1 / -1 !important;}
+  /* chapter breaks */
+  #work .group-head{display:block;margin:110px 0 4px;padding-top:30px;border-top:1px solid var(--panel-line);position:relative;}
+  #work .group-head:first-child{margin-top:24px;}
+  #work .group-head::before{content:"";position:absolute;top:-1px;left:0;width:72px;height:2px;background:var(--gh,var(--accent));border-radius:0;}
+  #work .group-head::after{display:none;}
+  #work .group-head .en,#work .group-head .zh{display:block;font-family:var(--display);font-size:clamp(46px,6.4vw,96px);line-height:.95;letter-spacing:.02em;text-transform:uppercase;font-weight:400;
+    color:transparent;-webkit-text-stroke:1px rgba(236,232,224,.4);}
+  #work .group-head .zh{font-family:var(--body);font-weight:700;letter-spacing:.06em;}
+  #work .group-head [hidden]{display:none !important;}
+  #work .project-grid .group-head + .session{border-top:0;}
+  #work #project-chantal-camus > .reel-list{max-width:78%;}
+  @media(max-width:900px){#work #project-chantal-camus > .reel-list{max-width:none;}}
+  @media(max-width:900px){
+    #work .project-grid{grid-template-columns:1fr;column-gap:0;}
+    #work .project-grid > *,#work #project-wing,#work #project-chantal-camus,#work #project-mr-love,#work #project-idle-huntress,#work #project-ash-valley{grid-column:1 / -1;}
+    #work .group-head{margin-top:72px;}
+    #work .session.compact > ol{grid-template-columns:repeat(2,minmax(0,1fr)) !important;}
+  }
+  /* identity as a closing credit band, not a gallery */
+  .identity .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr);gap:0 56px;align-items:center;}
+  .identity .section-label{margin:0 0 10px;grid-column:1;grid-row:1;align-self:end;}
+  .identity .identity-credit{grid-column:1;grid-row:2;align-self:start;margin:0;font-size:13px;line-height:1.7;}
+  .identity .identity-credit a{white-space:nowrap;}
+  .identity .identity-grid{grid-column:2;grid-row:1 / span 2;display:flex;gap:10px;justify-content:flex-end;}
+  .identity .identity-grid figure{flex:0 0 auto;height:150px;border:0;background:none;overflow:hidden;border-radius:2px;}
+  .identity .identity-grid img{height:100%;width:auto;filter:saturate(.55) brightness(.8);transition:filter .5s ease;}
+  .identity .identity-grid figure:hover img{filter:none;}
+  @media(max-width:900px){.identity .wrap{grid-template-columns:1fr;row-gap:0;}.identity .identity-grid{margin-top:22px;}.identity .identity-grid{grid-column:1;grid-row:auto;justify-content:flex-start;overflow-x:auto;}
+    .identity .identity-grid figure{height:120px;}}
+  /* ===== creative pass: lead release + vinyl sleeves ===== */
+  #work .session:not(.compact) > ol{grid-auto-flow:dense;grid-template-columns:repeat(4,minmax(0,1fr)) !important;}
+  #work .session:not(.compact) > ol > li:first-child,#work .session:not(.compact) > ol > li.zh:nth-child(2){grid-column:span 2;grid-row:span 2;}
+  #work .session:not(.compact) > ol > li:first-child .t-title,#work .session:not(.compact) > ol > li:first-child .reel-title,
+  #work .session:not(.compact) > ol > li.zh:nth-child(2) .reel-title{font-size:17px;}
+  #work #project-qi-xia > ol{grid-template-columns:repeat(4,minmax(0,1fr)) !important;}
+  #work #project-qi-xia > ol > li:first-child{grid-row:auto;}
+  /* vinyl behind square record covers */
+  #work .track-list .thumb{overflow:visible !important;isolation:isolate;}
+  #work .track-list .thumb:not(.ph){background:none !important;}
+  #work .session > ol > li{position:relative;z-index:0;}
+  #work .session > ol > li:hover,#work .session > ol > li:focus-within{z-index:2;}
+  #work .session > ol a{justify-content:flex-start !important;height:auto !important;}
+  #work .track-list .thumb img{position:relative;z-index:1;border-radius:2px;box-shadow:6px 0 18px rgba(0,0,0,.45);}
+  #work .track-list .thumb::after{display:none;}
+  #work .track-list .thumb:not(.ph)::before{content:"";position:absolute;z-index:0;top:4%;left:13%;width:92%;height:92%;border-radius:50%;
+    background:radial-gradient(circle,var(--accent) 0 9%,#111 9.5% 11%,transparent 11.5%),radial-gradient(circle at 35% 30%,rgba(255,255,255,.10),transparent 55%),repeating-radial-gradient(circle,#161615 0 2px,#2e2e2b 2.5px 4px),#161615;
+    box-shadow:inset 0 0 0 1px rgba(255,255,255,.14),0 0 0 1px rgba(0,0,0,.6);transition:left .7s cubic-bezier(.2,.7,.2,1),transform .9s cubic-bezier(.2,.7,.2,1);}
+  #work .track-list a:hover .thumb:not(.ph)::before,#work .track-list a:focus-visible .thumb:not(.ph)::before{left:20%;transform:rotate(40deg);}
+  #work .track-list a:hover .thumb img{transform:none;}
+  #work .track-list a::before{z-index:3;}
+  #work .project-grid .session{overflow:visible;}
+  @media(max-width:900px){
+    #work .session:not(.compact) > ol{grid-template-columns:repeat(2,minmax(0,1fr)) !important;}
+    #work .session:not(.compact) > ol > li:first-child,#work .session:not(.compact) > ol > li.zh:nth-child(2){grid-row:auto;}
+  }
 </style>
 </head>
 <body>
@@ -838,7 +959,7 @@
     
 
     <div class="project-grid">
-    <p class="group-head"><span class="en">Records</span><span class="zh" hidden>唱片</span></p>
+    <p class="group-head" style="--gh:var(--a8-pink)"><span class="en">Records</span><span class="zh" hidden>唱片</span></p>
 <article id="project-eric-leo" class="session" data-cat="poprnb">
       <div class="session-head">
         <h3 class="artist-name">Eric Leo</h3>
@@ -869,7 +990,7 @@
       </ol>
     </article>
 
-    <article id="project-wing" class="session" data-cat="electronic">
+    <article id="project-wing" class="session compact" data-cat="electronic">
       <div class="session-head">
         <h3 class="artist-name">Wing</h3>
         <p class="genre-tag en">Dubstep · EDM · Pop</p>
@@ -896,7 +1017,7 @@
     </article>
 
 
-    <article id="project-chantal-camus" class="session" data-cat="rock">
+    <article id="project-chantal-camus" class="session compact" data-cat="rock">
       <div class="session-head">
         <h3 class="artist-name">Chantal Camus</h3>
         <p class="genre-tag en">Alternative Rock · Indie Rock</p>
@@ -917,7 +1038,7 @@
 
 
 
-    <p class="group-head"><span class="en">Screen &amp; Games</span><span class="zh" hidden>影視與遊戲</span></p>
+    <p class="group-head" style="--gh:var(--a8-green)"><span class="en">Screen &amp; Games</span><span class="zh" hidden>影視與遊戲</span></p>
     <article id="project-wuthering-waves" class="session" data-cat="games">
       <div class="session-head">
         <h3 class="artist-name">Wuthering Waves <span class="cjk-alt">鳴潮</span></h3>
@@ -993,7 +1114,7 @@
 
       </ol>
     </article>
-    <article id="project-mr-love" class="session" data-cat="games">
+    <article id="project-mr-love" class="session compact" data-cat="games">
       <div class="session-head">
         <h3 class="artist-name">Mr Love: Queen's Choice <span class="cjk-alt">戀與製作人</span></h3>
         <p class="genre-tag en">Game Feature Music · Papergames</p>
@@ -1015,7 +1136,7 @@
         </a></li>
       </ol>
     </article>
-    <article id="project-idle-huntress" class="session" data-cat="games">
+    <article id="project-idle-huntress" class="session compact" data-cat="games">
       <div class="session-head">
         <h3 class="artist-name">Idle Huntress <span class="cjk-alt">放置少女</span></h3>
         <p class="genre-tag en">Girl's Land · 9th Anniversary PV · Electronic</p>
@@ -1037,7 +1158,7 @@
         </a></li>
       </ol>
     </article>
-    <article id="project-ash-valley" class="session film" data-cat="film">
+    <article id="project-ash-valley" class="session film compact" data-cat="film">
       <div class="session-head">
         <h3 class="artist-name">Echoes of Ash Valley</h3>
         <p class="genre-tag en">Cinematic Scoring · Venice Immersive 2024</p>
@@ -1067,7 +1188,7 @@
         </a></li>
       </ol>
     </article>
-    <p class="group-head"><span class="en">New Music</span><span class="zh" hidden>新音樂</span></p>
+    <p class="group-head" style="--gh:var(--a8-purple)"><span class="en">New Music</span><span class="zh" hidden>新音樂</span></p>
     <article id="project-qi-xia" class="session" data-cat="experimental">
       <div class="session-head">
         <h3 class="artist-name">Qi Xia</h3>
@@ -1147,7 +1268,7 @@
 <section class="identity" id="identity" aria-labelledby="identityHeading">
   <div class="wrap">
     <h2 class="section-label" id="identityHeading"><span class="en">Identity</span><span class="zh" hidden>品牌識別</span></h2>
-    <p class="identity-credit"><span class="en">Brand identity · Art direction — PROJECT21</span><span class="zh" hidden>品牌識別 · 藝術指導 — PROJECT21</span></p>
+    <p class="identity-credit"><span class="en">Brand identity &amp; art direction by</span><span class="zh" hidden>品牌識別與藝術指導</span> <a href="https://project21design.com/" target="_blank" rel="noopener">PROJECT21 ↗</a></p>
     <div class="identity-grid">
       <figure><img src="assets/identity/a8-identity-system.webp" width="1600" height="1200" loading="lazy" decoding="async" alt="A8 Recording identity system: speaker-cone tiles in pink, yellow, green and purple, the yellow speaker emblem, and a halftone card reading A8 Recording Music Base New York"></figure>
       <figure><img src="assets/identity/a8-poster-2026-working.webp" width="1200" height="1600" loading="lazy" decoding="async" alt="A8 Recording 2026 Working poster: inverted halftone portrait with ears and a speaker-cone tile"></figure>
@@ -1164,7 +1285,7 @@
     <div class="contact-row">
       <a class="contact-pill" href="mailto:A8RECORDINGNYC@GMAIL.COM">A8RECORDINGNYC@GMAIL.COM</a>
     </div>
-    <p class="foot-mark">A8RECORDINGNYC © <span id="year"></span> · <span class="en">founded by</span><span class="zh" hidden>創辦人</span> <a href="https://oceanmountainlai.art/" target="_blank" rel="noopener">Toby Hysan</a></p>
+    <p class="foot-mark">A8RECORDINGNYC © <span id="year"></span> · <span class="en">founded by</span><span class="zh" hidden>創辦人</span> <a href="https://oceanmountainlai.art/" target="_blank" rel="noopener">Toby Hysan</a> · <span class="en">identity by</span><span class="zh" hidden>品牌識別</span> <a href="https://project21design.com/" target="_blank" rel="noopener">PROJECT21</a></p>
   </div>
 </footer>
 
