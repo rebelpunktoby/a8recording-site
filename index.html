@@ -715,7 +715,7 @@
   @media(prefers-reduced-motion:no-preference){
     .a8-tile.cone i{animation:woof 1.333s cubic-bezier(.3,0,.2,1) infinite;}
     .a8-tile.rings i{animation:groove 2.667s ease-in-out infinite;}
-    .a8-ways span::after{animation:vu 2.4s ease-in-out infinite;animation-delay:calc(var(--d,0) * -.6s);}
+    .a8-ways span::after{animation:vu 7s cubic-bezier(.45,0,.55,1) infinite;animation-delay:calc(var(--d,0) * -1.75s);}
     .a8-ways span:nth-child(2){--d:1}.a8-ways span:nth-child(3){--d:2}.a8-ways span:nth-child(4){--d:3}
     .tc .r{animation:recPulse 1.8s ease-in-out infinite;}
     @supports (animation-timeline:view()){
@@ -724,7 +724,7 @@
   }
   @keyframes woof{0%{transform:scale(1);}6%{transform:scale(1.045);}30%{transform:scale(.995);}55%,100%{transform:scale(1);}}
   @keyframes groove{0%,100%{filter:brightness(1);}50%{filter:brightness(1.25);}}
-  @keyframes vu{0%,100%{transform:scaleX(1);}18%{transform:scaleX(.62);}34%{transform:scaleX(.9);}52%{transform:scaleX(.48);}70%{transform:scaleX(.96);}86%{transform:scaleX(.7);}}
+  @keyframes vu{0%,100%{transform:scaleX(1);}30%{transform:scaleX(.82);}55%{transform:scaleX(.94);}78%{transform:scaleX(.76);}}
   @keyframes cardIn{from{opacity:0;transform:translateY(22px);}to{opacity:1;transform:none;}}
   /* panel v3: scope, grid, sweep, spec labels */
   .signal-art .grid{position:absolute;inset:0;pointer-events:none;z-index:0;
