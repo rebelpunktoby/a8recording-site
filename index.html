@@ -911,8 +911,6 @@
   #work .group-head.gh-new::after{width:96px;background-image:url(assets/identity/a8-identity-system.webp);background-size:723px auto;background-position:-491px -278px;-webkit-mask:none;mask:none;}
   @media(prefers-reduced-motion:no-preference){#work .group-head::after{transition:opacity .8s ease;}#work .group-head:hover::after{opacity:.8;}}
   @media(max-width:900px){#work .group-head::after{transform:scale(.55);bottom:-2px;}}
-  .role .rl{display:block;}
-  .role .rl + .rl{color:var(--muted);}
   /* two-tone audio clip: peaks dim, body bright (from the Rootless Raven hook) */
   .nav-wave path.pk{opacity:.38;}
   .nav-wave path.rm{opacity:1;}
@@ -960,6 +958,19 @@
   /* hero speakers and section plates share a soft colour bloom */
   .services::after{content:"";position:absolute;z-index:-1;right:-8%;top:10%;width:40%;height:80%;pointer-events:none;background:radial-gradient(closest-side,rgba(240,224,0,.08),transparent);mix-blend-mode:screen;}
   .profile::after{content:"";position:absolute;z-index:-1;right:6%;top:22%;width:30%;height:56%;pointer-events:none;background:radial-gradient(closest-side,rgba(240,64,96,.09),transparent);mix-blend-mode:screen;}
+  /* hero subline lockup */
+  .hero .role{max-width:none;font-weight:500;}
+  .hero .role .rl{display:block;}
+  .hero .role .r1{font-size:17px;letter-spacing:.005em;color:var(--text);}
+  .hero .role .r1 b{font-family:var(--mono);font-weight:400;font-size:.72em;letter-spacing:.2em;text-transform:uppercase;color:var(--accent);margin-right:.55em;vertical-align:.12em;}
+  .hero .role .r1 i{font-style:normal;color:var(--muted-dim);margin:0 .12em;}
+  .hero .role .r2{margin-top:6px;padding-left:22px;position:relative;font-family:'Instrument Serif',serif;font-style:italic;font-weight:400;font-size:25px;line-height:1.2;color:#D9D4DD;letter-spacing:.005em;}
+  .hero .role .r2::before{content:"";position:absolute;left:0;top:.62em;width:14px;height:1px;background:var(--accent);}
+  .hero .role .r2 i{color:var(--accent);}
+  .hero .role .zh .r2{font-family:inherit;font-style:normal;font-size:19px;letter-spacing:.06em;}
+  .hero .role .zh i{font-style:normal;}
+  .hero .role .zh .r1 b{font-family:inherit;letter-spacing:.08em;font-size:.82em;}
+  @media(max-width:600px){.hero .role .r1{font-size:15.5px;}.hero .role .r2{font-size:22px;}}
 </style>
 </head>
 <body>
@@ -1001,8 +1012,8 @@
       <span class="zh" hidden><span class="h-l" data-t="創作於此，">創作於此，</span><span class="h-l h-zh2" data-t="迴響世界。">迴響世界。</span></span>
     </h1>
     <p class="role">
-      <span class="en"><span class="rl">Cross-genre songwriting <span class="sep">&amp;</span> production —</span><span class="rl">from first demo to world stage.</span></span>
-      <span class="zh" hidden><span class="rl">跨曲風詞曲創作與製作，</span><span class="rl">從第一版 demo 到世界舞台。</span></span>
+      <span class="en"><span class="rl r1"><b>Cross-genre</b> songwriting <i>&amp;</i> production</span><span class="rl r2">from first demo <i>to</i> world stage.</span></span>
+      <span class="zh" hidden><span class="rl r1"><b>跨曲風</b>詞曲創作<i>＆</i>製作</span><span class="rl r2">從第一版 demo，<i>到</i>世界舞台。</span></span>
     </p>
     <p class="tags">
       <span class="en">R&amp;B · Neo-Soul · Dance · Afrobeat · Hip-Hop · Alternative Pop · Rock · Cinematic &amp; Immersive Scoring</span>
@@ -1376,9 +1387,9 @@
   <div class="wrap">
     <h2 class="section-label" id="aboutHeading"><span class="en">About</span><span class="zh" hidden>關於 A8</span></h2>
     <p class="en lede verse"><span class="ln">A8 Recording</span><span class="ln">is a production house</span><span class="ln in">and a songwriting label —</span><span class="ln">somewhere between the chart</span><span class="ln in">and the experiment.</span><span class="gap"></span><span class="ln">Founded in New York.</span><span class="ln">Now writing, producing and scoring</span><span class="ln in">across borders.</span></p>
-    <p class="en detail verse"><span class="ln">From the first demo</span><span class="ln in">to the final master —</span><span class="ln">original songwriting, studio production,</span><span class="ln">engineered for release, broadcast and screen.</span><span class="gap"></span><span class="ln">Rooted in jazz and composition</span><span class="ln in">at The New School.</span><span class="ln">Moving between chart-ready hooks</span><span class="ln in">and avant-garde records,</span><span class="ln">and out into interactive scores for games.</span></p>
+    <p class="en detail verse"><span class="ln">From the first demo</span><span class="ln in">to the final master —</span><span class="ln">original songwriting, studio production,</span><span class="ln">engineered for release, broadcast and screen.</span><span class="gap"></span><span class="ln">Rooted in jazz and composition</span><span class="ln in">at The New School,</span><span class="ln in">music technology at NYU.</span><span class="ln">Moving between chart-ready hooks</span><span class="ln in">and avant-garde records,</span><span class="ln">and out into interactive scores for games.</span></p>
     <p class="zh lede verse" hidden><span class="ln">A8 Recording</span><span class="ln">是音樂製作廠牌，</span><span class="ln in">也是詞曲創作工作室——</span><span class="ln">站在主流</span><span class="ln in">與實驗之間。</span><span class="gap"></span><span class="ln">起於紐約，</span><span class="ln">如今在國界之外</span><span class="ln in">寫歌、製作、配樂。</span></p>
-    <p class="zh detail verse" hidden><span class="ln">從第一版 demo</span><span class="ln in">到最終母帶——</span><span class="ln">原創詞曲、錄音室製作，</span><span class="ln">為發行、廣播與影視而做。</span><span class="gap"></span><span class="ln">根在爵士與作曲，</span><span class="ln in">來自 The New School。</span><span class="ln">在流行的鉤子</span><span class="ln in">與前衛的唱片之間來回，</span><span class="ln">也走進遊戲的互動配樂。</span></p>
+    <p class="zh detail verse" hidden><span class="ln">從第一版 demo</span><span class="ln in">到最終母帶——</span><span class="ln">原創詞曲、錄音室製作，</span><span class="ln">為發行、廣播與影視而做。</span><span class="gap"></span><span class="ln">根在爵士與作曲，</span><span class="ln in">來自 The New School，</span><span class="ln in">音樂科技走過 NYU。</span><span class="ln">在流行的鉤子</span><span class="ln in">與前衛的唱片之間來回，</span><span class="ln">也走進遊戲的互動配樂。</span></p>
     <div class="people">
       <p><span class="who">Toby Hysan</span><span class="p-role en">Founder · Director · Producer</span><span class="p-role zh" hidden>創辦人 · 總監 · 製作人</span><a href="https://oceanmountainlai.art/" target="_blank" rel="noopener">OceanMountain ↗</a></p>
       <p><span class="who">Wing</span><span class="p-role en">In-house Producer · Game &amp; Screen</span><span class="p-role zh" hidden>駐廠製作人 · 遊戲與影視</span></p>
