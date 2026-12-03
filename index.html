@@ -746,6 +746,12 @@
   @keyframes scopeRun{from{transform:translateX(0);}to{transform:translateX(-400px);}}
   @keyframes sweep{0%{left:0;opacity:0;}8%{opacity:1;}92%{opacity:1;}100%{left:100%;opacity:0;}}
   @media(max-width:700px){.signal-art{aspect-ratio:1.02;}.signal-art .a8-mark{margin-top:34px;}.scope{top:14%;height:12%;}}
+  /* nav waveform: idles slowly, livens with scroll */
+  .brand-row{display:inline-flex;align-items:center;gap:14px;min-width:0;}
+  .nav-wave{width:84px;height:18px;flex:0 0 auto;overflow:hidden;-webkit-mask:linear-gradient(90deg,transparent,#000 22%,#000 78%,transparent);mask:linear-gradient(90deg,transparent,#000 22%,#000 78%,transparent);}
+  .nav-wave path{fill:none;stroke:var(--accent);stroke-width:1.2;vector-effect:non-scaling-stroke;stroke-linejoin:round;opacity:.75;}
+  .nw-amp{transform-origin:0 10px;transform:scaleY(var(--amp,.35));}
+  @media(max-width:380px){.nav-wave{width:56px;}}
 </style>
 </head>
 <body>
@@ -753,7 +759,7 @@
 
 <header class="topbar">
   <div class="wrap">
-    <span class="word">A8<span class="dot">●</span>RECORDINGNYC</span>
+    <span class="brand-row"><span class="word">A8<span class="dot">●</span>RECORDINGNYC</span><svg class="nav-wave" viewBox="0 0 120 20" preserveAspectRatio="none" aria-hidden="true"><g class="nw-amp"><g class="nw-run"><path d="M0,10.0 L3,12.5 L6,14.0 L9,14.2 L12,13.4 L15,12.7 L18,12.8 L21,13.9 L24,14.9 L27,14.9 L30,13.3 L33,10.4 L36,7.2 L39,5.0 L42,4.4 L45,5.0 L48,5.8 L51,5.9 L54,5.3 L57,4.5 L60,4.6 L63,6.3 L66,9.3 L69,12.4 L72,14.6 L75,15.1 L78,14.3 L81,13.1 L84,12.6 L87,13.1 L90,14.0 L93,14.2 L96,13.1 L99,10.9 L102,8.3 L105,6.7 L108,6.7 L111,7.9 L114,9.4 L117,10.1 L120,9.5 L123,8.3 L126,7.4 L129,7.7 L132,9.1 L135,11.0 L138,12.3 L141,12.1 L144,10.8 L147,9.3 L150,8.6 L153,9.3 L156,10.8 L159,12.1 L162,12.3 L165,11.0 L168,9.1 L171,7.7 L174,7.4 L177,8.3 L180,9.5 L183,10.1 L186,9.4 L189,7.9 L192,6.7 L195,6.7 L198,8.3 L201,10.9 L204,13.1 L207,14.2 L210,14.0 L213,13.1 L216,12.6 L219,13.1 L222,14.3 L225,15.1 L228,14.6 L231,12.4 L234,9.3 L237,6.3 L240,4.6 L243,4.5 L246,5.3 L249,5.9 L252,5.8 L255,5.0 L258,4.4 L261,5.0 L264,7.2 L267,10.4 L270,13.3 L273,14.9 L276,14.9 L279,13.9 L282,12.8 L285,12.7 L288,13.4 L291,14.2 L294,14.0 L297,12.5 L300,10.0 L303,7.6 L306,6.5 L309,7.0 L312,8.4 L315,9.7 L318,10.0 L321,9.2 L324,7.9 L327,7.3 L330,8.0 L333,9.8 L336,11.6 L339,12.4 L342,11.8 L345,10.3 L348,8.9 L351,8.7 L354,9.7 L357,11.3 L360,12.3 L363,12.0 L366,10.4 L369,8.5 L372,7.4 L375,7.6 L378,8.7 L381,9.8 L384,10.0 L387,8.9 L390,7.4 L393,6.5 L396,7.1 L399,9.1"/></g></g></svg></span>
     <nav aria-label="Main navigation">
       <a class="nav-link" href="#work"><span class="en">Work</span><span class="zh" hidden>作品</span></a>
       <a class="nav-link" href="#services"><span class="en">Services</span><span class="zh" hidden>服務</span></a>
@@ -1203,6 +1209,12 @@
     });
     toggle.dataset.lang = 'en';
     document.getElementById('year').textContent = new Date().getFullYear();
+    (function(){var w=document.querySelector('.nav-wave');if(!w||matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+      var last=scrollY,amp=.35,x=0,t0=performance.now(),run=w.querySelector('.nw-run');
+      function tick(now){var dt=Math.min((now-t0)/1000,.05);t0=now;var v=Math.min(Math.abs(scrollY-last)/40,1);last=scrollY;
+        amp+=((.35+v*.85)-amp)*(v>0?.3:.05);x=(x+dt*(30+amp*90))%200;
+        w.style.setProperty('--amp',amp.toFixed(3));run.style.transform='translateX('+(-x).toFixed(1)+'px)';requestAnimationFrame(tick);}
+      requestAnimationFrame(tick);})();
     (function(){var el=document.getElementById('tc');if(!el||matchMedia('(prefers-reduced-motion: reduce)').matches)return;
       var t0=performance.now(),p=function(n){return(n<10?'0':'')+n};
       (function f(now){var s=(now-t0)/1000,fr=Math.floor((s%1)*24),S=Math.floor(s);el.textContent=p(Math.floor(S/3600))+':'+p(Math.floor(S/60)%60)+':'+p(S%60)+':'+p(fr);requestAnimationFrame(f);})(t0);})();
