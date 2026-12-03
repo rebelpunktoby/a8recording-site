@@ -657,7 +657,7 @@
     background:radial-gradient(38% 46% at 14% 34%,rgba(240,224,0,.09),transparent 70%),
                radial-gradient(30% 40% at 82% 58%,rgba(192,0,240,.08),transparent 70%),
                radial-gradient(26% 34% at 64% 96%,rgba(240,64,96,.05),transparent 70%);}
-  .work-section{position:relative;isolation:isolate;}
+  .work-section{position:relative;isolation:isolate;background:rgb(13,13,12);}
   .work-section::before{content:"";position:absolute;z-index:-1;inset:0;pointer-events:none;
     background:radial-gradient(40% 30% at 90% 10%,rgba(48,160,0,.045),transparent 70%),radial-gradient(45% 30% at 6% 62%,rgba(240,224,0,.035),transparent 70%);}
   @media(prefers-reduced-motion:no-preference){.hero::before{animation:bgDrift 26s ease-in-out infinite alternate;}}
@@ -893,6 +893,14 @@
   }
   #work .project-grid .session[hidden],#work #project-qi-xia[hidden],#work .project-grid.filtered .group-head{display:none !important;}
   #work .project-grid.filtered .session{grid-column:1 / -1 !important;}
+  /* identity fragments on the Works chapter titles (crops of the PROJECT21 plates) */
+  #work .group-head::after{display:block !important;content:"";position:absolute;right:0;bottom:-6px;height:190px;pointer-events:none;background-repeat:no-repeat;opacity:.5;mix-blend-mode:screen;
+    -webkit-mask:linear-gradient(90deg,transparent,#000 40%);mask:linear-gradient(90deg,transparent,#000 40%);transform-origin:100% 100%;}
+  #work .group-head.gh-rec::after{width:275px;background-image:url(assets/identity/a8-identity-system.webp);background-size:792px auto;background-position:-148.5px -77px;}
+  #work .group-head.gh-scr::after{width:106px;background-image:url(assets/identity/a8-poster-2026-working.webp);background-size:652px auto;background-position:-57px -252.5px;opacity:.6;-webkit-mask:none;mask:none;}
+  #work .group-head.gh-new::after{width:96px;background-image:url(assets/identity/a8-identity-system.webp);background-size:723px auto;background-position:-491px -278px;-webkit-mask:none;mask:none;}
+  @media(prefers-reduced-motion:no-preference){#work .group-head::after{transition:opacity .8s ease;}#work .group-head:hover::after{opacity:.8;}}
+  @media(max-width:900px){#work .group-head::after{transform:scale(.55);bottom:-2px;}}
 </style>
 </head>
 <body>
@@ -979,7 +987,7 @@
     
 
     <div class="project-grid">
-    <p class="group-head" style="--gh:var(--a8-pink)"><span class="en">Records</span><span class="zh" hidden>唱片</span></p>
+    <p class="group-head gh-rec" style="--gh:var(--a8-green)"><span class="en">Records</span><span class="zh" hidden>唱片</span></p>
 <article id="project-eric-leo" class="session" data-cat="poprnb">
       <div class="session-head">
         <h3 class="artist-name">Eric Leo</h3>
@@ -1058,7 +1066,7 @@
 
 
 
-    <p class="group-head" style="--gh:var(--a8-green)"><span class="en">Screen &amp; Games</span><span class="zh" hidden>影視與遊戲</span></p>
+    <p class="group-head gh-scr" style="--gh:var(--a8-yellow)"><span class="en">Screen &amp; Games</span><span class="zh" hidden>影視與遊戲</span></p>
     <article id="project-wuthering-waves" class="session" data-cat="games">
       <div class="session-head">
         <h3 class="artist-name">Wuthering Waves <span class="cjk-alt">鳴潮</span></h3>
@@ -1208,7 +1216,7 @@
         </a></li>
       </ol>
     </article>
-    <p class="group-head" style="--gh:var(--a8-purple)"><span class="en">New Music</span><span class="zh" hidden>新音樂</span></p>
+    <p class="group-head gh-new" style="--gh:var(--a8-pink)"><span class="en">New Music</span><span class="zh" hidden>新音樂</span></p>
     <article id="project-qi-xia" class="session" data-cat="experimental">
       <div class="session-head">
         <h3 class="artist-name">Qi Xia</h3>
@@ -1285,17 +1293,6 @@
   </div>
 </section>
 
-<section class="identity" id="identity" aria-labelledby="identityHeading">
-  <div class="wrap">
-    <h2 class="section-label" id="identityHeading"><span class="en">Identity</span><span class="zh" hidden>品牌識別</span></h2>
-    <p class="identity-credit"><span class="en">Brand identity &amp; art direction by</span><span class="zh" hidden>品牌識別與藝術指導</span> <a href="https://project21design.com/" target="_blank" rel="noopener">PROJECT21 ↗</a></p>
-    <div class="identity-grid">
-      <figure><img src="assets/identity/a8-identity-system.webp" width="1600" height="1200" loading="lazy" decoding="async" alt="A8 Recording identity system: speaker-cone tiles in pink, yellow, green and purple, the yellow speaker emblem, and a halftone card reading A8 Recording Music Base New York"></figure>
-      <figure><img src="assets/identity/a8-poster-2026-working.webp" width="1200" height="1600" loading="lazy" decoding="async" alt="A8 Recording 2026 Working poster: inverted halftone portrait with ears and a speaker-cone tile"></figure>
-      <figure><img src="assets/identity/a8-totes.webp" width="1200" height="1600" loading="lazy" decoding="async" alt="A8 Recording tote bags in four colourways"></figure>
-    </div>
-  </div>
-</section>
 </main>
 
 <footer>
@@ -1305,7 +1302,7 @@
     <div class="contact-row">
       <a class="contact-pill" href="mailto:A8RECORDINGNYC@GMAIL.COM">A8RECORDINGNYC@GMAIL.COM</a>
     </div>
-    <p class="foot-mark">A8RECORDINGNYC © <span id="year"></span> · <span class="en">founded by</span><span class="zh" hidden>創辦人</span> <a href="https://oceanmountainlai.art/" target="_blank" rel="noopener">Toby Hysan</a> · <span class="en">identity by</span><span class="zh" hidden>品牌識別</span> <a href="https://project21design.com/" target="_blank" rel="noopener">PROJECT21</a></p>
+    <p class="foot-mark">A8RECORDINGNYC © <span id="year"></span> · <span class="en">founded by</span><span class="zh" hidden>創辦人</span> <a href="https://oceanmountainlai.art/" target="_blank" rel="noopener">Toby Hysan</a> · <span class="en">brand identity &amp; art direction by</span><span class="zh" hidden>品牌識別與藝術指導</span> <a href="https://project21design.com/" target="_blank" rel="noopener">PROJECT21 ↗</a></p>
   </div>
 </footer>
 
