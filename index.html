@@ -1025,6 +1025,20 @@
   #work .session:not(.compact) > .reel-list > li.wide .thumb{aspect-ratio:3.3/1 !important;}
   @media(max-width:900px){#work .session:not(.compact) > ol > li.wide .thumb{aspect-ratio:2.08/1 !important;}}
   #work .standout .fest{display:block;margin-top:14px;padding-left:12px;border-left:1px solid var(--tone,var(--accent));font-family:var(--mono);font-style:normal;font-size:10.5px;line-height:1.75;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);}
+  /* zigzag: alternate full-width projects mirror left/right */
+  @media(min-width:901px){
+    #work #project-zekiizo,#work #project-qi-xia{grid-template-columns:minmax(0,2.15fr) minmax(0,1fr) !important;}
+    #work #project-zekiizo > .session-head,#work #project-qi-xia > .session-head{grid-column:2;text-align:right;}
+    #work #project-zekiizo > .standout,#work #project-zekiizo > ol,#work #project-zekiizo > .end-credits,
+    #work #project-qi-xia > .standout,#work #project-qi-xia > ol,#work #project-qi-xia > .end-credits{grid-column:1;}
+    #work #project-zekiizo > .standout,#work #project-qi-xia > .standout{justify-self:end;text-align:right;}
+    #work #project-zekiizo .standout .fest,#work #project-qi-xia .standout .fest{padding-left:0;padding-right:12px;border-left:0;border-right:1px solid var(--tone,var(--accent));}
+    #work #project-zekiizo > ol{direction:rtl;}
+    #work #project-zekiizo > ol > li{direction:ltr;text-align:left;}
+    #work #project-qi-xia > ol{justify-content:end;}
+    #work #project-qi-xia > ol > li:first-child{grid-column:3 / 5;}
+    #work #project-qi-xia > .end-credits{text-align:right;}
+  }
 </style>
 </head>
 <body>
