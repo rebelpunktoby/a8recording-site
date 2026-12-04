@@ -724,7 +724,9 @@
   .a8-tile.rings i{transform-origin:center;}
   @media(prefers-reduced-motion:no-preference){
     .a8-tile.cone i{animation:woof 1.333s cubic-bezier(.3,0,.2,1) infinite;}
-    .a8-tile.rings i{animation:groove 2.667s ease-in-out infinite;}
+    .a8-tile.rings i{animation:ringPump 1.333s cubic-bezier(.3,0,.2,1) infinite;animation-delay:-.667s;}
+    .a8-tile.rings::before,.a8-tile.rings::after{animation:ringWave 2.667s cubic-bezier(.2,.6,.3,1) infinite;}
+    .a8-tile.rings::after{animation-delay:-1.333s;}
     .a8-ways span::after{animation:vu 7s cubic-bezier(.45,0,.55,1) infinite;animation-delay:calc(var(--d,0) * -1.75s);}
     .a8-ways span:nth-child(2){--d:1}.a8-ways span:nth-child(3){--d:2}.a8-ways span:nth-child(4){--d:3}
     .tc .r{animation:recPulse 1.8s ease-in-out infinite;}
@@ -981,6 +983,12 @@
   @media(max-width:700px){h1.name{letter-spacing:.05em;line-height:.92;}h1.name .en .h-l{letter-spacing:.05em;}h1.name .h-w{margin-left:.6em;font-size:1.22em;}}
   #work .end-credits{line-height:1.9;margin:16px 0 0;font-family:var(--mono);font-size:10.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted-dim);border-top:1px solid var(--panel-line);padding-top:10px;}
   #work .end-credits b{font-weight:400;color:var(--tone,var(--accent));}
+  /* ringed speaker: off-beat pump + rings radiating out */
+  .a8-tile.rings{position:relative;overflow:hidden;}
+  .a8-tile.rings::before,.a8-tile.rings::after{content:"";position:absolute;left:50%;top:50%;width:84%;aspect-ratio:1;border-radius:50%;pointer-events:none;
+    border:2px solid rgba(240,224,0,.9);box-shadow:0 0 18px 2px rgba(240,224,0,.45),inset 0 0 14px rgba(240,224,0,.35);mix-blend-mode:screen;transform:translate(-50%,-50%) scale(.06);opacity:0;}
+  @keyframes ringPump{0%{transform:scale(1);filter:brightness(1);}7%{transform:scale(1.06);filter:brightness(1.7);}32%{transform:scale(.99);filter:brightness(1.05);}60%,100%{transform:scale(1);filter:brightness(1);}}
+  @keyframes ringWave{0%{transform:translate(-50%,-50%) scale(.06);opacity:0;}6%{opacity:1;}55%{opacity:.5;}100%{transform:translate(-50%,-50%) scale(1.02);opacity:0;}}
 </style>
 </head>
 <body>
