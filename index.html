@@ -987,6 +987,9 @@
   @keyframes ringWave{0%{transform:translate(-50%,-50%) scale(.06);opacity:0;}6%{opacity:1;}55%{opacity:.5;}100%{transform:translate(-50%,-50%) scale(1.02);opacity:0;}}
   .foot-credits{font-family:var(--mono);font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin:26px 0 10px;}
   .foot-credits b{font-weight:400;color:var(--text);white-space:nowrap;}
+  /* mirrored twin before the nav links: the two waves face each other across the bar */
+  .nav-wave-r{transform:scaleX(-1);opacity:.85;margin-right:6px;}
+  @media(max-width:760px){.nav-wave-r{display:none;}}
 </style>
 </head>
 <body>
@@ -1463,11 +1466,13 @@
     });
     toggle.dataset.lang = 'en';
     document.getElementById('year').textContent = new Date().getFullYear();
-    (function(){var w=document.querySelector('.nav-wave');if(!w||matchMedia('(prefers-reduced-motion: reduce)').matches)return;
-      var last=scrollY,amp=.34,x=0,t0=performance.now(),run=w.querySelector('.nw-run');
+    (function(){var w=document.querySelector('.nav-wave'),nv=document.querySelector('.topbar nav');if(!w)return;
+      var w2=w.cloneNode(true);w2.classList.add('nav-wave-r');if(nv)nv.insertBefore(w2,nv.firstChild);
+      if(matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+      var last=scrollY,amp=.34,x=0,t0=performance.now(),run=w.querySelector('.nw-run'),run2=w2.querySelector('.nw-run');
       function tick(now){var dt=Math.min((now-t0)/1000,.05);t0=now;var v=Math.min(Math.abs(scrollY-last)/40,1);last=scrollY;
         var tgt=.34+v*.9;amp+=(tgt-amp)*(tgt>amp?.12:.025);x=(x+dt*(12+(amp-.34)*70))%200;
-        w.style.setProperty('--amp',amp.toFixed(3));run.style.transform='translateX('+(-x).toFixed(1)+'px)';requestAnimationFrame(tick);}
+        var a=amp.toFixed(3),tx='translateX('+(-x).toFixed(1)+'px)';w.style.setProperty('--amp',a);w2.style.setProperty('--amp',a);run.style.transform=tx;run2.style.transform=tx;requestAnimationFrame(tick);}
       requestAnimationFrame(tick);})();
     (function(){var el=document.getElementById('tc');if(!el||matchMedia('(prefers-reduced-motion: reduce)').matches)return;
       var t0=performance.now(),p=function(n){return(n<10?'0':'')+n};
