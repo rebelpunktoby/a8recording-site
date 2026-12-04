@@ -990,6 +990,41 @@
   /* mirrored twin before the nav links: the two waves face each other across the bar */
   .nav-wave-r{transform:scaleX(-1);opacity:.85;margin-right:6px;}
   @media(max-width:760px){.nav-wave-r{display:none;}}
+  /* ===== Services as a signal chain ===== */
+  #services .services-grid{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:0 26px;border:0;background:none;position:relative;padding-top:40px;margin-top:8px;}
+  #services .services-grid::before{content:"";position:absolute;left:5px;right:0;top:5px;height:1px;background:linear-gradient(90deg,var(--accent),rgba(240,224,0,.12));}
+  #services .services-grid::after{content:"";position:absolute;top:2px;left:0;width:56px;height:7px;border-radius:4px;background:radial-gradient(closest-side,rgba(240,224,0,.95),rgba(240,224,0,0));filter:blur(.5px);opacity:0;}
+  #services .svc{padding:0;border:0;background:none;position:relative;}
+  #services .svc:hover{background:none;}
+  #services .svc::before{content:"";position:absolute;top:-40px;left:0;width:11px;height:11px;margin:0;border-radius:50%;background:var(--bg,#0d0d0c);box-shadow:inset 0 0 0 1.5px var(--accent);transition:background .3s ease,transform .3s ease;}
+  #services .svc:hover::before{background:var(--accent);transform:scale(1.25);}
+  #services .svc h3{font-size:15px;line-height:1.3;margin-bottom:9px;}
+  #services .svc p{font-size:13px;line-height:1.6;}
+  #services .svc:last-child::after{content:"";position:absolute;top:-40px;left:16px;width:5px;height:11px;border-radius:2px;background:var(--accent);opacity:.0;}
+  @media(prefers-reduced-motion:no-preference){#services .services-grid::after{animation:signal 7s cubic-bezier(.5,0,.5,1) infinite;}}
+  @keyframes signal{0%{left:0;opacity:0;}6%{opacity:1;}90%{opacity:1;}100%{left:calc(100% - 56px);opacity:0;}}
+  .services::before{opacity:.09 !important;}
+  @media(max-width:1100px){
+    #services .services-grid{grid-template-columns:1fr;padding:0 0 0 34px;}
+    #services .services-grid::before{left:5px;right:auto;top:6px;bottom:6px;width:1px;height:auto;background:linear-gradient(180deg,var(--accent),rgba(240,224,0,.12));}
+    #services .services-grid::after{left:2px;top:0;width:7px;height:56px;background:radial-gradient(closest-side,rgba(240,224,0,.95),rgba(240,224,0,0));}
+    #services .svc{padding:0 0 26px;}
+    #services .svc::before{top:4px;left:-34px;}
+    @keyframes signal{0%{top:0;opacity:0;}6%{opacity:1;}90%{opacity:1;}100%{top:calc(100% - 56px);opacity:0;}}
+  }
+  /* ===== Contact as a big send-off ===== */
+  footer .available{font-size:clamp(16px,1.5vw,19px);max-width:46ch;}
+  footer .contact-row{margin:22px 0 34px;}
+  footer .contact-pill{display:inline-block;padding:0 0 6px;border:0;border-radius:0;background:none;font-family:var(--display,'Anton'),sans-serif;font-size:clamp(28px,4.6vw,66px);line-height:1;letter-spacing:.015em;color:var(--text);
+    background-image:linear-gradient(var(--accent),var(--accent));background-size:0 2px;background-repeat:no-repeat;background-position:0 100%;transition:background-size .5s cubic-bezier(.2,.7,.2,1),color .3s ease;word-break:break-all;}
+  footer .contact-pill:hover,footer .contact-pill:focus-visible{color:var(--accent);background-size:100% 2px;}
+  footer .contact-pill::after{content:" ↗";font-size:.5em;vertical-align:.55em;color:var(--accent);}
+  /* ===== Works: lead + three fills the last slot with a wide tile ===== */
+  #work .session:not(.compact) > ol > li.wide{grid-column:span 2;}
+  #work .session:not(.compact) > ol > li.wide .thumb{aspect-ratio:2.08/1 !important;}
+  #work .session:not(.compact) > .reel-list > li.wide .thumb{aspect-ratio:3.3/1 !important;}
+  @media(max-width:900px){#work .session:not(.compact) > ol > li.wide .thumb{aspect-ratio:2.08/1 !important;}}
+  #work .standout .fest{display:block;margin-top:14px;padding-left:12px;border-left:1px solid var(--tone,var(--accent));font-family:var(--mono);font-style:normal;font-size:10.5px;line-height:1.75;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);}
 </style>
 </head>
 <body>
@@ -1309,8 +1344,8 @@
         <p class="credit en">Prod. <b>Toby Hysan</b> · A8</p>
         <p class="credit zh" hidden>製作 · <b>Toby Hysan</b> · A8</p>
       </div>
-      <p class="standout en">Score, lyrics and vocal writing for this immersive sci-fi film (dir. Shu Zhu) — official selection, Venice Immersive, La Biennale di Venezia (81st Venice International Film Festival).</p>
-      <p class="standout zh" hidden>為此沉浸式科幻 VR 電影（導演 Shu Zhu）創作配樂、歌詞與人聲；入選 2024 威尼斯影展沉浸式單元（第 81 屆威尼斯國際影展）。</p>
+      <p class="standout en">Score, lyrics and vocal writing for Shu Zhu's immersive sci-fi film.<span class="fest">Official Selection<br>Venice Immersive · La Biennale di Venezia<br>81st Venice International Film Festival, 2024</span></p>
+      <p class="standout zh" hidden>為 Shu Zhu 導演的沉浸式科幻 VR 電影，創作配樂、歌詞與人聲。<span class="fest">正式入選<br>威尼斯影展沉浸式單元 · La Biennale di Venezia<br>第 81 屆威尼斯國際影展，2024</span></p>
       
       <ol class="reel-list">
         <li><a href="https://www.youtube.com/watch?v=9aS_Rc8XxU0" target="_blank" rel="noopener">
@@ -1474,6 +1509,10 @@
         var tgt=.34+v*.9;amp+=(tgt-amp)*(tgt>amp?.12:.025);x=(x+dt*(12+(amp-.34)*70))%200;
         var a=amp.toFixed(3),tx='translateX('+(-x).toFixed(1)+'px)';w.style.setProperty('--amp',a);w2.style.setProperty('--amp',a);run.style.transform=tx;run2.style.transform=tx;requestAnimationFrame(tick);}
       requestAnimationFrame(tick);})();
+    function fitLead(){document.querySelectorAll('#work .session:not(.compact) > ol').forEach(function(ol){
+      var lis=[].slice.call(ol.children).filter(function(l){return !l.hidden;});lis.forEach(function(l){l.classList.remove('wide');});
+      if(lis.length===4)lis[3].classList.add('wide');});}
+    fitLead();var lt=document.getElementById('langToggle');if(lt)lt.addEventListener('click',function(){setTimeout(fitLead,0);});
     (function(){var el=document.getElementById('tc');if(!el||matchMedia('(prefers-reduced-motion: reduce)').matches)return;
       var t0=performance.now(),p=function(n){return(n<10?'0':'')+n};
       (function f(now){var s=(now-t0)/1000,fr=Math.floor((s%1)*24),S=Math.floor(s);el.textContent=p(Math.floor(S/3600))+':'+p(Math.floor(S/60)%60)+':'+p(S%60)+':'+p(fr);requestAnimationFrame(f);})(t0);})();
