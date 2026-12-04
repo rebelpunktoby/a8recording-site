@@ -931,7 +931,7 @@
   @media(max-width:600px){.profile .lede.verse{font-size:18.5px;}.profile .verse .ln.in{padding-left:1.1em;}}
   @keyframes lnIn{from{opacity:0;transform:translateY(8px);}to{opacity:1;transform:none;}}
   /* chapter tones: repeated elements share one colour per chapter and blend in layers */
-  #project-eric-leo,#project-wing,#project-chantal-camus,#project-zekiizo{--tone:var(--a8-green,#30A000);}
+  #project-eric-leo,#project-wing,#project-chantal-camus,#project-zekiizo{--tone:#7f9a75;}
   #project-wuthering-waves,#project-mr-love,#project-idle-huntress,#project-ash-valley{--tone:var(--a8-yellow,#F0E000);}
   #project-qi-xia{--tone:var(--a8-pink,#F04060);}
   /* identity fragments: duotone in the chapter colour + offset ghost layer */
@@ -944,7 +944,7 @@
   /* covers: hover lifts saturation and adds a tone wash + glow */
   #work .session > ol .thumb{position:relative;}
   #work .track-list .thumb::after{display:block !important;content:"";position:absolute;inset:0;z-index:2;pointer-events:none;border-radius:2px;
-    background:linear-gradient(160deg,color-mix(in srgb,var(--tone,var(--accent)) 30%,transparent),transparent 55%);mix-blend-mode:color;opacity:.55;transition:opacity .6s ease;}
+    background:linear-gradient(160deg,color-mix(in srgb,var(--tone,var(--accent)) 30%,transparent),transparent 55%);mix-blend-mode:color;opacity:.3;transition:opacity .6s ease;}
   #work .track-list a:hover .thumb::after,#work .track-list a:focus-visible .thumb::after{opacity:0;}
   #work .session > ol a:hover .thumb img{box-shadow:0 10px 30px -12px color-mix(in srgb,var(--tone,var(--accent)) 70%,transparent),6px 0 18px rgba(0,0,0,.45);}
   #work .session > ol a:hover .t-title,#work .session > ol a:hover .reel-title{color:var(--tone,var(--accent));}
@@ -971,6 +971,8 @@
   .hero .role .zh i{font-style:normal;}
   .hero .role .zh .r1 b{font-family:inherit;letter-spacing:.08em;font-size:.82em;}
   @media(max-width:600px){.hero .role .r1{font-size:15.5px;}.hero .role .r2{font-size:22px;}}
+  #work .group-head.gh-rec{--gh:color-mix(in srgb,#30A000 60%,#9a9a92);}
+  #work .group-head.gh-rec::after{opacity:.38;background-blend-mode:luminosity;}
 </style>
 </head>
 <body>
@@ -1057,7 +1059,7 @@
     
 
     <div class="project-grid">
-    <p class="group-head gh-rec" style="--gh:var(--a8-green)"><span class="en">Records</span><span class="zh" hidden>唱片</span></p>
+    <p class="group-head gh-rec" style="--gh:#5f7d55"><span class="en">Records</span><span class="zh" hidden>唱片</span></p>
 <article id="project-eric-leo" class="session" data-cat="poprnb">
       <div class="session-head">
         <h3 class="artist-name">Eric Leo</h3>
