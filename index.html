@@ -973,6 +973,13 @@
   @media(max-width:600px){.hero .role .r1{font-size:15.5px;}.hero .role .r2{font-size:22px;}}
   #work .group-head.gh-rec{--gh:color-mix(in srgb,#30A000 60%,#9a9a92);}
   #work .group-head.gh-rec::after{opacity:.38;background-blend-mode:luminosity;}
+  /* hero type v4: tighter stack, wider caps, "written" tucked between the lines */
+  h1.name{line-height:.9;letter-spacing:.07em;margin-bottom:44px;}
+  h1.name .en .h-l{letter-spacing:.07em;}
+  h1.name .en .h-l:first-child{margin-left:-.04em;}
+  h1.name .h-w{font-size:1.28em;line-height:.7;margin:-.02em 0 .1em 1.05em;letter-spacing:.005em;position:relative;z-index:1;}
+  h1.name .en .h-l:last-child{padding-left:.0em;}
+  @media(max-width:700px){h1.name{letter-spacing:.05em;line-height:.92;}h1.name .en .h-l{letter-spacing:.05em;}h1.name .h-w{margin-left:.6em;font-size:1.22em;}}
 </style>
 </head>
 <body>
