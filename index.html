@@ -1046,6 +1046,14 @@
     #work #project-qi-xia > ol > li:first-child{grid-column:3 / 5;}
     #work #project-qi-xia > .end-credits{text-align:right;}
   }
+  /* hero genre flex: one slot cycling through the range */
+  .sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;}
+  .hero .role .gx{display:inline-block;position:relative;height:1.3em;overflow:hidden;vertical-align:-.28em;min-width:9ch;font-family:var(--mono);font-size:.72em;letter-spacing:.2em;text-transform:uppercase;color:var(--text);}
+  .hero .role .gx::before{content:"/";color:var(--muted-dim);margin-right:.7em;}
+  .hero .role .gx > span{display:inline-block;transition:transform .55s cubic-bezier(.2,.7,.2,1),opacity .55s,filter .55s;}
+  .hero .role .gx > span.out{transform:translateY(-110%);opacity:0;filter:blur(3px);}
+  .hero .role .gx > span.in{transform:translateY(110%);opacity:0;filter:blur(3px);transition:none;}
+
 </style>
 </head>
 <body>
@@ -1083,8 +1091,8 @@
       <span class="zh" hidden><span class="h-l" data-t="創作於此，">創作於此，</span><span class="h-l h-zh2" data-t="迴響世界。">迴響世界。</span></span>
     </h1>
     <p class="role">
-      <span class="en"><span class="rl r1"><b>Cross-genre</b></span><span class="rl r2">from first demo <i>to</i> world stage.</span></span>
-      <span class="zh" hidden><span class="rl r1"><b>跨曲風</b></span><span class="rl r2">從第一版 demo，<i>到</i>世界舞台。</span></span>
+      <span class="en"><span class="rl r1"><b>Cross-genre</b><span class="gx" data-g="R&amp;B|Neo-Soul|Afrobeat|Hip-Hop|Dance|Alt-Pop|Hyperpop|Rock|Dubstep|Film score|Game score|Immersive" aria-hidden="true"><span>R&amp;B</span></span><span class="sr-only">R&amp;B, neo-soul, Afrobeat, hip-hop, dance, alt-pop, hyperpop, rock, dubstep, film, game and immersive scoring</span></span><span class="rl r2">from first demo <i>to</i> world stage.</span></span>
+      <span class="zh" hidden><span class="rl r1"><b>跨曲風</b><span class="gx" data-g="R&amp;B|Neo-Soul|Afrobeat|嘻哈|Dance|另類流行|Hyperpop|搖滾|Dubstep|電影配樂|遊戲配樂|沉浸式" aria-hidden="true"><span>R&amp;B</span></span></span><span class="rl r2">從第一版 demo，<i>到</i>世界舞台。</span></span>
     </p>
      <a class="hero-listen" href="#work"><span class="en">Explore the work</span><span class="zh" hidden>探索作品</span> <span aria-hidden="true">↘</span></a>
     </div><div class="signal-art" role="img" aria-label="A8 Recording Studio logo">
@@ -1524,6 +1532,11 @@
       var t0=performance.now(),p=function(n){return(n<10?'0':'')+n};
       (function f(now){var s=(now-t0)/1000,fr=Math.floor((s%1)*24),S=Math.floor(s);el.textContent=p(Math.floor(S/3600))+':'+p(Math.floor(S/60)%60)+':'+p(S%60)+':'+p(fr);requestAnimationFrame(f);})(t0);})();
 
+
+    (function(){var rm=matchMedia('(prefers-reduced-motion: reduce)').matches;
+      document.querySelectorAll('.hero .gx').forEach(function(el){var g=el.dataset.g.split('|'),i=0,sp=el.firstElementChild;
+        if(rm)return;setInterval(function(){if(el.offsetParent===null)return;sp.classList.add('out');
+          setTimeout(function(){i=(i+1)%g.length;sp.innerHTML=g[i];sp.classList.remove('out');sp.classList.add('in');sp.offsetWidth;sp.classList.remove('in');},420);},1900);});})();
     // WORK FILTER LOGIC
     var filterBar = document.getElementById('workFilters');
     if (filterBar) {
