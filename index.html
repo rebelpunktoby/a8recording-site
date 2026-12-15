@@ -1054,6 +1054,13 @@
   .hero .role .gx > span.out{transform:translateY(-110%);opacity:0;filter:blur(3px);}
   .hero .role .gx > span.in{transform:translateY(110%);opacity:0;filter:blur(3px);transition:none;}
 
+  /* type hierarchy: Anton only for the headline (and the small nav brand); serif only for "written" */
+  .a8-word{font-family:var(--mono);font-weight:400;font-size:clamp(10px,.9vw,12.5px);letter-spacing:.32em;text-transform:uppercase;color:var(--muted);}
+  .hero .role .r2{font-family:var(--body);font-style:normal;font-weight:400;font-size:18px;letter-spacing:.005em;color:var(--muted);}
+  .hero .role .r2 i{font-style:normal;}
+  @media(max-width:600px){.hero .role .r2{font-size:16px;}.a8-word{font-size:9.5px;letter-spacing:.2em;}}
+  .a8-word{white-space:nowrap;}
+
 </style>
 </head>
 <body>
