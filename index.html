@@ -1074,6 +1074,15 @@
   .a8-hint{grid-column:1/-1;justify-self:center;font-family:var(--mono);font-size:9.5px;letter-spacing:.3em;text-transform:uppercase;color:var(--muted-dim);opacity:.8;transition:opacity .6s;}
   .a8-hint.gone{opacity:0;}
 
+  /* headline set: filled SONGS / serif "written" / serif ampersand + outlined PRODUCED */
+  h1.name .h-3{display:flex;align-items:baseline;gap:.08em;text-shadow:none;}
+  h1.name .h-3::after{content:none;}
+  h1.name .h-amp{font-family:'Instrument Serif',serif;font-style:italic;font-weight:400;text-transform:none;color:var(--accent);font-size:1.18em;line-height:.7;letter-spacing:0;text-shadow:0 0 .5em rgba(240,224,0,.18);margin-right:.04em;}
+  h1.name .h-o{color:transparent;-webkit-text-stroke:2px var(--text);paint-order:stroke;letter-spacing:.01em;}
+  @supports not (-webkit-text-stroke:1px){h1.name .h-o{color:var(--text);}}
+  h1.name .en .h-l:first-child{text-shadow:0 .03em .12em rgba(0,0,0,.4);}
+  @media(max-width:700px){h1.name .h-o{-webkit-text-stroke:1.5px var(--text);}}
+
 </style>
 </head>
 <body>
@@ -1107,7 +1116,7 @@
   </div>
   <div class="wrap hero-inner"><div class="hero-copy">
     <h1 class="name">
-      <span class="en"><span class="h-l" data-t="Songs,">Songs,</span> <em class="h-w" data-t="written">written</em> <span class="h-l" data-t="and produced.">and produced.</span></span>
+      <span class="en"><span class="h-l" data-t="Songs,">Songs,</span> <em class="h-w" data-t="written">written</em> <span class="h-l h-3"><em class="h-amp">&amp;</em><span class="h-o">produced.</span></span></span>
       <span class="zh" hidden><span class="h-l" data-t="創作於此，">創作於此，</span><span class="h-l h-zh2" data-t="迴響世界。">迴響世界。</span></span>
     </h1>
     <p class="role">
