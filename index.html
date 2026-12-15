@@ -1083,6 +1083,16 @@
   h1.name .en .h-l:first-child{text-shadow:0 .03em .12em rgba(0,0,0,.4);}
   @media(max-width:700px){h1.name .h-o{-webkit-text-stroke:1.5px var(--text);}}
 
+  /* work heads: sound leads, name follows */
+  #work .session-head{display:flex;flex-direction:column;}
+  #work .session-head .genre-tag{order:-1;font-family:var(--body);font-size:clamp(15px,1.15vw,17px);font-weight:500;letter-spacing:.01em;line-height:1.45;color:var(--tone,var(--accent));margin:0 0 12px;text-transform:none;}
+  #work .artist-name{font-size:clamp(26px,2.3vw,36px);margin-bottom:10px;}
+  #work .session.compact .artist-name{font-size:clamp(22px,1.9vw,30px);}
+  #work .credit{font-size:10px;color:var(--muted);}
+  #work .credit b{color:var(--text);font-weight:400;}
+  #work .standout .fest{text-transform:none;font-family:var(--body);font-size:13px;letter-spacing:.01em;line-height:1.6;}
+  #work .track-list .t-extra .nw{white-space:nowrap !important;display:inline-block;}
+
 </style>
 </head>
 <body>
@@ -1161,8 +1171,8 @@
 <article id="project-eric-leo" class="session" data-cat="poprnb">
       <div class="session-head">
         <h3 class="artist-name">Eric Leo</h3>
-        <p class="genre-tag en">R&amp;B · Neo-Soul · Afrobeat · Hip-Hop</p>
-        <p class="genre-tag zh" hidden>R&amp;B / Neo-Soul / Afrobeat / 嘻哈</p>
+        <p class="genre-tag en">R&amp;B · Neo-Soul · Afrobeat</p>
+        <p class="genre-tag zh" hidden>R&amp;B · Neo-Soul · Afrobeat</p>
         <p class="credit en">Prod. <b>A8 in-house</b></p>
         <p class="credit zh" hidden>製作 · <b>A8 駐廠團隊</b></p>
       </div>
@@ -1171,19 +1181,19 @@
       <ol class="track-list">
         <li><a href="https://on.soundcloud.com/xTGjSKMl7R88owU4l7" target="_blank" rel="noopener">
           <span class="thumb"><img src="assets/thumbs/sc_24oclock.webp" alt="" loading="lazy" decoding="async"></span><span class="idx"></span><span class="t-title">24 O’Clock</span>
-          <span class="t-genre"><span class="en">Album</span><span class="zh" hidden>專輯</span> · R&amp;B / Neo-Soul</span><span class="play">▸ <span class="en">Listen</span><span class="zh" hidden>聆聽</span></span>
+          <span class="t-genre"><span class="en">Album</span><span class="zh" hidden>專輯</span> · R&amp;B · Neo-Soul</span><span class="play">▸ <span class="en">Listen</span><span class="zh" hidden>聆聽</span></span>
         </a></li>
         <li><a href="https://youtu.be/DWR2JrDC5kE" target="_blank" rel="noopener">
           <span class="thumb"><img src="assets/thumbs/yt_DWR2JrDC5kE.webp" alt="" loading="lazy" decoding="async"></span><span class="idx"></span><span class="t-title">Rain (Mood for Love)</span>
-          <span class="t-genre">Afrobeat / R&amp;B</span><span class="t-extra">Prod. Toby Hysan · feat. Eric Leo</span><span class="play">▸ <span class="en">Listen</span><span class="zh" hidden>聆聽</span></span>
+          <span class="t-genre">Afrobeat · R&amp;B</span><span class="t-extra"><span class="nw">Prod. Toby Hysan</span> · <span class="nw">feat. Eric Leo</span></span><span class="play">▸ <span class="en">Listen</span><span class="zh" hidden>聆聽</span></span>
         </a></li>
         <li><a href="https://youtu.be/Nkgu44pjRZI" target="_blank" rel="noopener">
           <span class="thumb"><img src="assets/thumbs/yt_Nkgu44pjRZI.webp" alt="" loading="lazy" decoding="async"></span><span class="idx"></span><span class="t-title">Angel Dust</span>
-          <span class="t-genre en">Melodic Trap / Psychedelic Hip-Hop</span><span class="t-genre zh" hidden>Melodic Trap / 迷幻嘻哈</span><span class="play">▸ <span class="en">Listen</span><span class="zh" hidden>聆聽</span></span>
+          <span class="t-genre en">Melodic Trap · Psychedelic Hip-Hop</span><span class="t-genre zh" hidden>Melodic Trap · 迷幻嘻哈</span><span class="play">▸ <span class="en">Listen</span><span class="zh" hidden>聆聽</span></span>
         </a></li>
         <li><a href="https://untitled.stream/library/track/X1j9gSyvFvgaNFcsLyDgC" target="_blank" rel="noopener">
           <span class="thumb ph" aria-hidden="true"></span><span class="idx"></span><span class="t-title">GONE MiSSiNG</span>
-          <span class="t-genre en">Contemporary Hip-Hop / R&amp;B</span><span class="t-genre zh" hidden>當代嘻哈 / R&amp;B</span><span class="t-extra"><span class="en">Hoboken 07030 · unreleased album</span><span class="zh" hidden>Hoboken 07030 · 未發行專輯</span></span><span class="play">▸ <span class="en">Listen</span><span class="zh" hidden>聆聽</span></span>
+          <span class="t-genre en">Contemporary Hip-Hop · R&amp;B</span><span class="t-genre zh" hidden>當代嘻哈 · R&amp;B</span><span class="t-extra"><span class="en">Hoboken 07030 · unreleased album</span><span class="zh" hidden>Hoboken 07030 · 未發行專輯</span></span><span class="play">▸ <span class="en">Listen</span><span class="zh" hidden>聆聽</span></span>
         </a></li>
       </ol>
     </article>
@@ -1201,19 +1211,19 @@
       <ol class="track-list">
         <li class="en"><a href="https://music.youtube.com/watch?v=y5JrbMiITxM" target="_blank" rel="noopener">
           <span class="thumb"><img src="assets/thumbs/ne_1381125345.webp" alt="" loading="lazy" decoding="async"></span><span class="idx"></span><span class="t-title">你來的那天</span>
-          <span class="t-genre en">Melodic EDM / Future Bass Pop</span><span class="t-genre zh" hidden>Melodic EDM / Future Bass Pop</span><span class="play">▸ <span class="en">Listen</span><span class="zh" hidden>聆聽</span></span>
+          <span class="t-genre en">Melodic EDM · Future Bass Pop</span><span class="t-genre zh" hidden>Melodic EDM · Future Bass Pop</span><span class="play">▸ <span class="en">Listen</span><span class="zh" hidden>聆聽</span></span>
         </a></li>
         <li class="zh" hidden><a href="https://music.163.com/song?id=1381125345" target="_blank" rel="noopener">
           <span class="thumb"><img src="assets/thumbs/ne_1381125345.webp" alt="" loading="lazy" decoding="async"></span><span class="idx"></span><span class="t-title">你來的那天</span>
-          <span class="t-genre en">Melodic EDM / Future Bass Pop</span><span class="t-genre zh" hidden>Melodic EDM / Future Bass Pop</span><span class="play">▸ <span class="en">Listen</span><span class="zh" hidden>聆聽</span></span>
+          <span class="t-genre en">Melodic EDM · Future Bass Pop</span><span class="t-genre zh" hidden>Melodic EDM · Future Bass Pop</span><span class="play">▸ <span class="en">Listen</span><span class="zh" hidden>聆聽</span></span>
         </a></li>
         <li><a href="https://music.163.com/song?id=1382808465" target="_blank" rel="noopener">
           <span class="thumb"><img src="assets/thumbs/ne_1382808465.webp" alt="" loading="lazy" decoding="async"></span><span class="idx"></span><span class="t-title">LOST</span>
-          <span class="t-genre en">Pop EDM / Melodic Dubstep</span><span class="t-genre zh" hidden>Pop EDM / Melodic Dubstep</span><span class="play">▸ <span class="en">Listen</span><span class="zh" hidden>聆聽</span></span>
+          <span class="t-genre en">Pop EDM · Melodic Dubstep</span><span class="t-genre zh" hidden>Pop EDM · Melodic Dubstep</span><span class="play">▸ <span class="en">Listen</span><span class="zh" hidden>聆聽</span></span>
         </a></li>
         <li><a href="https://music.163.com/song?id=2144326358" target="_blank" rel="noopener">
           <span class="thumb"><img src="assets/thumbs/ne_2144326358.webp" alt="" loading="lazy" decoding="async"></span><span class="idx"></span><span class="t-title">Waken</span>
-          <span class="t-genre en">Melodic EDM / Cinematic Pop</span><span class="t-genre zh" hidden>Melodic EDM / Cinematic Pop</span><span class="play">▸ <span class="en">Listen</span><span class="zh" hidden>聆聽</span></span>
+          <span class="t-genre en">Melodic EDM · Cinematic Pop</span><span class="t-genre zh" hidden>Melodic EDM · Cinematic Pop</span><span class="play">▸ <span class="en">Listen</span><span class="zh" hidden>聆聽</span></span>
         </a></li>
       </ol>
     </article>
@@ -1222,8 +1232,8 @@
     <article id="project-chantal-camus" class="session compact" data-cat="rock">
       <div class="session-head">
         <h3 class="artist-name">Chantal Camus</h3>
-        <p class="genre-tag en">Alternative Rock · Indie Rock</p>
-        <p class="genre-tag zh" hidden>另類搖滾 / 獨立搖滾</p>
+        <p class="genre-tag en">Alt-Rock · Indie Rock</p>
+        <p class="genre-tag zh" hidden>另類搖滾 · 獨立搖滾</p>
         <p class="credit en">Prod. <b>A8 in-house</b></p>
         <p class="credit zh" hidden>製作 · <b>A8 駐廠團隊</b></p>
       </div>
@@ -1232,7 +1242,7 @@
       <ol class="reel-list">
         <li><a href="https://www.youtube.com/watch?v=OvG5b63NFkU" target="_blank" rel="noopener">
           <span class="thumb"><img src="assets/thumbs/yt_OvG5b63NFkU.webp" alt="" loading="lazy" decoding="async"></span><span class="r-idx"></span>
-          <span class="reel-main"><span class="reel-title">Heartache</span><span class="reel-meta">Emo Rock / Grunge</span></span>
+          <span class="reel-main"><span class="reel-title">Heartache</span><span class="reel-meta">Emo Rock · Grunge</span></span>
           <span class="play">▸ <span class="en">Watch</span><span class="zh" hidden>觀看</span></span>
         </a></li>
       </ol>
@@ -1241,33 +1251,33 @@
     <article id="project-zekiizo" class="session" data-cat="poprnb electronic rock">
       <div class="session-head">
         <h3 class="artist-name">Zekiizo</h3>
-        <p class="genre-tag en">Alt-Pop · Electro-Pop · Indie Rock</p>
-        <p class="genre-tag zh" hidden>另類流行 · 電子流行 · 獨立搖滾</p>
+        <p class="genre-tag en">Hyperpop · Trance-Pop · Dance Trap</p>
+        <p class="genre-tag zh" hidden>Hyperpop · Trance-Pop · Dance Trap</p>
         <p class="credit en">Prod. <b>A8 in-house</b></p>
         <p class="credit zh" hidden>製作 · <b>A8 駐廠團隊</b></p>
       </div>
-      <p class="standout en">Dark, synth-driven alt-pop with dancefloor hooks.<span class="fest">Hyperpop · trance-pop · dance trap<br>turning toward alt-rock and emo</span></p>
-      <p class="standout zh" hidden>暗黑、合成器驅動的另類流行，為舞池而寫的旋律。<span class="fest">Hyperpop · Trance-Pop · Dance Trap<br>正轉向另類搖滾與 Emo</span></p>
+      <p class="standout en">Dark, synth-driven alt-pop with dancefloor hooks.<span class="fest">Turning toward alt-rock and emo</span></p>
+      <p class="standout zh" hidden>暗黑、合成器驅動的另類流行，為舞池而寫的旋律。<span class="fest">正轉向另類搖滾與 Emo</span></p>
       <ol class="track-list">
         <li><a href="https://youtube.com/playlist?list=PLFmiDbU5b0L8OmX_6ke0Z8dZPgiact3n3" target="_blank" rel="noopener">
           <span class="thumb"><img src="assets/thumbs/zk_finalfantasy.webp" alt="" loading="lazy" decoding="async"></span><span class="idx"></span><span class="t-title">Final Fantasy</span>
-          <span class="t-genre"><span class="en">Album · 13 tracks · Alt / Electronic</span><span class="zh" hidden>專輯 · 13 首 · 另類 / 電子</span></span><span class="play">▸ <span class="en">Listen</span><span class="zh" hidden>聆聽</span></span>
+          <span class="t-genre"><span class="en">Album · 13 tracks · Alt · Electronic</span><span class="zh" hidden>專輯 · 13 首 · 另類 · 電子</span></span><span class="play">▸ <span class="en">Listen</span><span class="zh" hidden>聆聽</span></span>
         </a></li>
         <li><a href="https://www.youtube.com/watch?v=HheNbxNj5eA" target="_blank" rel="noopener">
           <span class="thumb"><img src="assets/thumbs/zk_shotgun.webp" alt="" loading="lazy" decoding="async"></span><span class="idx"></span><span class="t-title">SHOTGUN</span>
-          <span class="t-genre">Hyperpop / Dance Pop</span><span class="play">▸ <span class="en">Listen</span><span class="zh" hidden>聆聽</span></span>
+          <span class="t-genre">Hyperpop · Dance Pop</span><span class="play">▸ <span class="en">Listen</span><span class="zh" hidden>聆聽</span></span>
         </a></li>
         <li><a href="https://www.youtube.com/watch?v=gc5C1OjzzPA" target="_blank" rel="noopener">
           <span class="thumb"><img src="assets/thumbs/zk_kiss.webp" alt="" loading="lazy" decoding="async"></span><span class="idx"></span><span class="t-title">KISS</span>
-          <span class="t-genre en">Electro-Pop / Trance-Pop</span><span class="t-genre zh" hidden>電子流行 / Trance-Pop</span><span class="play">▸ <span class="en">Listen</span><span class="zh" hidden>聆聽</span></span>
+          <span class="t-genre en">Electro-Pop · Trance-Pop</span><span class="t-genre zh" hidden>電子流行 · Trance-Pop</span><span class="play">▸ <span class="en">Listen</span><span class="zh" hidden>聆聽</span></span>
         </a></li>
         <li><a href="https://www.youtube.com/watch?v=B0QkWBW5o1Q" target="_blank" rel="noopener">
           <span class="thumb"><img src="assets/thumbs/zk_ricochet.webp" alt="" loading="lazy" decoding="async"></span><span class="idx"></span><span class="t-title">Ricochet</span>
-          <span class="t-genre en">Dark Alt-Pop / Dance Trap</span><span class="t-genre zh" hidden>暗黑流行 / Dance Trap</span><span class="play">▸ <span class="en">Listen</span><span class="zh" hidden>聆聽</span></span>
+          <span class="t-genre en">Dark Alt-Pop · Dance Trap</span><span class="t-genre zh" hidden>暗黑流行 · Dance Trap</span><span class="play">▸ <span class="en">Listen</span><span class="zh" hidden>聆聽</span></span>
         </a></li>
         <li><a href="https://untitled.stream/library/project/8Cf3cV7HNGSS57Z9SdazQ" target="_blank" rel="noopener">
           <span class="thumb"><img src="assets/thumbs/zk_unreleased.webp" alt="" loading="lazy" decoding="async"></span><span class="idx"></span><span class="t-title">Demo</span>
-          <span class="t-genre en">Alt-Rock / Emo Rock</span><span class="t-genre zh" hidden>另類搖滾 / Emo Rock</span><span class="t-extra"><span class="en">unreleased</span><span class="zh" hidden>未發行</span></span><span class="play">▸ <span class="en">Listen</span><span class="zh" hidden>聆聽</span></span>
+          <span class="t-genre en">Alt-Rock · Emo Rock</span><span class="t-genre zh" hidden>另類搖滾 · Emo Rock</span><span class="t-extra"><span class="en">unreleased</span><span class="zh" hidden>未發行</span></span><span class="play">▸ <span class="en">Listen</span><span class="zh" hidden>聆聽</span></span>
         </a></li>
       </ol>
     </article>
@@ -1278,10 +1288,8 @@
     <article id="project-wuthering-waves" class="session" data-cat="games">
       <div class="session-head">
         <h3 class="artist-name">Wuthering Waves <span class="cjk-alt">鳴潮</span></h3>
-        <p class="genre-tag en">Trailer &amp; Promotional Scoring · Kuro Games</p>
-        <p class="genre-tag zh" hidden>宣傳／預告配樂 · 庫洛遊戲</p>
-        <p class="credit en">Prod. <b>Wing</b> · A8</p>
-        <p class="credit zh" hidden>製作 · <b>Wing</b> · A8</p>
+        <p class="genre-tag en">Game Trailers · Cinematic · Electronic</p>
+        <p class="genre-tag zh" hidden>遊戲預告 · 電影感 · 電子</p>
       </div>
       <p class="standout en">Version and campaign trailer music.<span class="fest">Kuro Games<br>The Game Awards trailers · 2024 &amp; 2025</span></p>
       <p class="standout zh" hidden>版本與宣傳預告配樂。<span class="fest">庫洛遊戲<br>The Game Awards 預告 · 2024 與 2025</span></p>
@@ -1292,7 +1300,7 @@
           <span class="thumb"><img src="assets/thumbs/yt_a5lSxOEDm5U.webp" alt="" loading="lazy" decoding="async"></span><span class="r-idx"></span>
           <span class="reel-main">
             <span class="reel-title">The Unchosen Dream <span class="r-cn">未選擇的夢</span></span>
-            <span class="reel-meta">Ver. 3.4 PV · Cyberpunk: Edgerunners × WuWa · Cinematic / Funk / Disco</span>
+            <span class="reel-meta">Ver. 3.4 PV · Cyberpunk: Edgerunners × WuWa · Cinematic · Funk · Disco</span>
           </span>
           <span class="play">▸ <span class="en">Watch Trailer</span><span class="zh" hidden>觀看預告</span></span>
         </a></li>
@@ -1300,7 +1308,7 @@
           <span class="thumb"><img src="assets/thumbs/yt_a5lSxOEDm5U.webp" alt="" loading="lazy" decoding="async"></span><span class="r-idx"></span>
           <span class="reel-main">
             <span class="reel-title">未選擇的夢 <span class="r-en">The Unchosen Dream</span></span>
-            <span class="reel-meta">Ver. 3.4 PV · Cyberpunk: Edgerunners × WuWa · Cinematic / Funk / Disco</span>
+            <span class="reel-meta">Ver. 3.4 PV · Cyberpunk: Edgerunners × WuWa · Cinematic · Funk · Disco</span>
           </span>
           <span class="play">▸ 觀看完整版 (Bilibili)</span>
         </a></li>
@@ -1309,7 +1317,7 @@
           <span class="thumb"><img src="assets/thumbs/bb_cityofglory.webp" alt="" loading="lazy" decoding="async"></span><span class="r-idx"></span>
           <span class="reel-main">
             <span class="reel-title"><span class="en">City of Glory <span class="r-cn">榮光之都</span></span><span class="zh" hidden>榮光之都 <span class="r-en">City of Glory</span></span></span>
-            <span class="reel-meta">Special Feature · Cinematic / Electronic Orchestral</span>
+            <span class="reel-meta">Special Feature · Cinematic · Electronic Orchestral</span>
           </span>
           <span class="play">▸ <span class="en">Watch</span><span class="zh" hidden>觀看</span></span>
         </a></li>
@@ -1354,10 +1362,8 @@
     <article id="project-mr-love" class="session compact" data-cat="games">
       <div class="session-head">
         <h3 class="artist-name">Mr Love: Queen's Choice <span class="cjk-alt">戀與製作人</span></h3>
-        <p class="genre-tag en">Game Feature Music · Papergames</p>
-        <p class="genre-tag zh" hidden>遊戲宣傳配樂 · 疊紙遊戲</p>
-        <p class="credit en">Prod. <b>Wing</b> · A8</p>
-        <p class="credit zh" hidden>製作 · <b>Wing</b> · A8</p>
+        <p class="genre-tag en">Game Feature · Electronic · Pop</p>
+        <p class="genre-tag zh" hidden>遊戲資料片 · 電子 · 流行</p>
       </div>
       <p class="standout en">Summer feature music for Papergames’ otome hit.</p>
       <p class="standout zh" hidden>為疊紙遊戲人氣乙女遊戲製作夏日資料片音樂。</p>
@@ -1377,10 +1383,8 @@
     <article id="project-idle-huntress" class="session compact" data-cat="games">
       <div class="session-head">
         <h3 class="artist-name">Idle Huntress <span class="cjk-alt">放置少女</span></h3>
-        <p class="genre-tag en">Girl's Land · 9th Anniversary PV · Electronic</p>
-        <p class="genre-tag zh" hidden>Girl's Land · 九週年紀念 PV · 電子</p>
-        <p class="credit en">Prod. <b>Wing</b> · A8</p>
-        <p class="credit zh" hidden>製作 · <b>Wing</b> · A8</p>
+        <p class="genre-tag en">Game PV · Electronic · Cyberpunk</p>
+        <p class="genre-tag zh" hidden>遊戲 PV · 電子 · 賽博龐克</p>
       </div>
       <p class="standout en">Electronic score for the 9th-anniversary PV of the idle JRPG.</p>
       <p class="standout zh" hidden>為放置類 JRPG 九週年紀念 PV 製作電子配樂。</p>
@@ -1390,7 +1394,7 @@
           <span class="thumb"><img src="assets/thumbs/yt_Rf8m7lJfqpE.webp" alt="" loading="lazy" decoding="async"></span><span class="r-idx"></span>
           <span class="reel-main">
             <span class="reel-title">「異変」</span>
-            <span class="reel-meta">9周年記念PV · Electronic / Cyberpunk</span>
+            <span class="reel-meta">9周年記念PV · Electronic · Cyberpunk</span>
           </span>
           <span class="play">▸ <span class="en">Watch</span><span class="zh" hidden>觀看</span></span>
         </a></li>
@@ -1400,10 +1404,8 @@
     <article id="project-ash-valley" class="session film compact" data-cat="film">
       <div class="session-head">
         <h3 class="artist-name">Echoes of Ash Valley</h3>
-        <p class="genre-tag en">Cinematic Scoring · Venice Immersive 2024</p>
-        <p class="genre-tag zh" hidden>電影配樂 / 沉浸式科幻 · 2024 威尼斯沉浸式單元</p>
-        <p class="credit en">Prod. <b>Toby Hysan</b> · A8</p>
-        <p class="credit zh" hidden>製作 · <b>Toby Hysan</b> · A8</p>
+        <p class="genre-tag en">Immersive Film · Cinematic · Vocal</p>
+        <p class="genre-tag zh" hidden>沉浸式影像 · 電影感 · 人聲</p>
       </div>
       <p class="standout en">Score, lyrics and vocal writing for Shu Zhu's immersive sci-fi film.<span class="fest">Official Selection<br>Venice Immersive · La Biennale di Venezia<br>81st Venice International Film Festival, 2024</span></p>
       <p class="standout zh" hidden>為 Shu Zhu 導演的沉浸式科幻 VR 電影，創作配樂、歌詞與人聲。<span class="fest">正式入選<br>威尼斯影展沉浸式單元 · La Biennale di Venezia<br>第 81 屆威尼斯國際影展，2024</span></p>
@@ -1421,7 +1423,7 @@
           <span class="thumb"><img src="assets/thumbs/echoes_score.webp" alt="" loading="lazy" decoding="async"></span><span class="r-idx"></span>
           <span class="reel-main">
             <span class="reel-title">Original Score</span>
-            <span class="reel-meta">Cinematic / Immersive</span>
+            <span class="reel-meta">Cinematic · Immersive</span>
           </span>
           <span class="play">▸ <span class="en">Listen</span><span class="zh" hidden>聆聽</span></span>
         </a></li>
@@ -1434,15 +1436,13 @@
         <h3 class="artist-name">Qi Xia</h3>
         <p class="genre-tag en">Experimental · Contemporary · Avant-Garde</p>
         <p class="genre-tag zh" hidden>實驗 · 當代 · 前衛</p>
-        <p class="credit en">With <b>Toby Hysan</b> · A8</p>
-        <p class="credit zh" hidden>合作 · <b>Toby Hysan</b> · A8</p>
       </div>
       <p class="standout en">Odd samples, processed textures, open sound experiments.<span class="fest">New-music collaboration with composer Qi Xia<br>Conservatory roots · reaching toward film &amp; game scoring</span></p>
       <p class="standout zh" hidden>奇異的取樣、處理過的質感、開放的聲音實驗。<span class="fest">與作曲家 Qi Xia 的新音樂合作<br>學院作曲為根 · 延伸至影視與遊戲配樂</span></p>
       <ol class="track-list">
         <li><a href="https://soundcloud.com/qi-xia-978413194/sugar" target="_blank" rel="noopener">
           <span class="thumb"><img src="assets/thumbs/sc_sugar.webp" alt="" loading="lazy" decoding="async"></span><span class="idx"></span><span class="t-title">Sugar</span>
-          <span class="t-genre"><span class="en">Experimental / Sound Collage</span><span class="zh" hidden>實驗 / 聲音拼貼</span></span><span class="play">▸ <span class="en">Listen</span><span class="zh" hidden>聆聽</span></span>
+          <span class="t-genre"><span class="en">Experimental · Sound Collage</span><span class="zh" hidden>實驗 · 聲音拼貼</span></span><span class="play">▸ <span class="en">Listen</span><span class="zh" hidden>聆聽</span></span>
         </a></li>
       </ol>
       <p class="end-credits"><span class="en">Composer — <b>Qi Xia</b><br>Producer — <b>Lawrence Song</b></span><span class="zh" hidden>作曲 — <b>Qi Xia</b><br>製作 — <b>Lawrence Song</b></span></p>
