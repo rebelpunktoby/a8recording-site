@@ -1158,6 +1158,20 @@
   .pkg-note a{color:var(--accent);}
   @media(max-width:560px){.pkg-path li{font-size:8px;letter-spacing:0;}}
 
+  /* meter: no words, scope reads as level */
+  .pkg-meter{display:grid;grid-template-columns:repeat(12,1fr);gap:3px;margin-top:8px;padding-top:14px;border-top:1px solid #262624;}
+  .pkg-meter i{height:12px;border-radius:1px;background:#22221d;transform-origin:bottom;}
+  .pkg-meter i.on{background:var(--accent);box-shadow:0 0 8px rgba(240,224,0,.45);}
+  .pkg-meter i.on:nth-child(n+9){background:#FFB400;box-shadow:0 0 8px rgba(255,180,0,.5);}
+  .pkg-meter i.on:nth-child(n+11){background:#FF6A2B;box-shadow:0 0 9px rgba(255,106,43,.55);}
+  .pkg-meter i:nth-child(1){height:6px}.pkg-meter i:nth-child(2){height:7px}.pkg-meter i:nth-child(3){height:8px}.pkg-meter i:nth-child(4){height:9px}.pkg-meter i:nth-child(5){height:10px}.pkg-meter i:nth-child(6){height:11px}.pkg-meter i:nth-child(7){height:12px}.pkg-meter i:nth-child(8){height:13px}.pkg-meter i:nth-child(9){height:14px}.pkg-meter i:nth-child(10){height:15px}.pkg-meter i:nth-child(11){height:16px}.pkg-meter i:nth-child(12){height:17px}
+  .pkg-meter{align-items:end;}
+  @media(prefers-reduced-motion:no-preference){
+    .pkg-meter i.on{animation:segIn .5s cubic-bezier(.2,.8,.2,1) both;animation-timeline:view();animation-range:entry 10% cover 35%;}
+    @keyframes segIn{from{transform:scaleY(.15);opacity:.2}to{transform:scaleY(1);opacity:1}}
+    .pkg-meter i.on:nth-child(2){animation-delay:.03s}
+  }
+
 </style>
 </head>
 <body>
@@ -1560,28 +1574,28 @@
         <span class="pkg-n">01</span>
         <h3><span class="en">Mix &amp; Master</span><span class="zh" hidden>混音與母帶</span></h3>
         <p class="en">One song, mixed and mastered for release. Two revision rounds included.</p><p class="zh" hidden>單曲混音與母帶，交付可直接發行的檔案，含兩輪修改。</p>
-                <ol class="pkg-path" aria-label="Included: Mix, Master"><li class=""><i></i><span class="en">Write</span><span class="zh" hidden>詞曲</span></li><li class=""><i></i><span class="en">Produce</span><span class="zh" hidden>製作</span></li><li class=""><i></i><span class="en">Vocal</span><span class="zh" hidden>人聲</span></li><li class="on"><i></i><span class="en">Mix</span><span class="zh" hidden>混音</span></li><li class="on"><i></i><span class="en">Master</span><span class="zh" hidden>母帶</span></li><li class=""><i></i><span class="en">Release</span><span class="zh" hidden>發行</span></li></ol>
+                <div class="pkg-meter" role="img" aria-label="Included: Mix, Master"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i></div>
         <span class="pkg-price"><span class="en"><small>From</small> <b>$450</b><small> / song</small></span><span class="zh" hidden><small>每首</small> <b>$450</b><small> 起</small></span></span>
       </div>
       <div class="pkg">
         <span class="pkg-n">02</span>
         <h3><span class="en">Production</span><span class="zh" hidden>編曲製作</span></h3>
         <p class="en">Your demo, arranged and fully produced, with mix and master included.</p><p class="zh" hidden>從你的 Demo 出發，完整編曲製作，含混音與母帶。</p>
-                <ol class="pkg-path" aria-label="Included: Produce, Mix, Master"><li class=""><i></i><span class="en">Write</span><span class="zh" hidden>詞曲</span></li><li class="on"><i></i><span class="en">Produce</span><span class="zh" hidden>製作</span></li><li class=""><i></i><span class="en">Vocal</span><span class="zh" hidden>人聲</span></li><li class="on"><i></i><span class="en">Mix</span><span class="zh" hidden>混音</span></li><li class="on"><i></i><span class="en">Master</span><span class="zh" hidden>母帶</span></li><li class=""><i></i><span class="en">Release</span><span class="zh" hidden>發行</span></li></ol>
+                <div class="pkg-meter" role="img" aria-label="Included: Produce, Mix, Master"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i></div>
         <span class="pkg-price"><span class="en"><small>From</small> <b>$1,500</b><small> / song</small></span><span class="zh" hidden><small>每首</small> <b>$1,500</b><small> 起</small></span></span>
       </div>
       <div class="pkg pkg-big">
         <span class="pkg-n">03</span>
         <h3><span class="en">Demo to Release</span><span class="zh" hidden>從 Demo 到發行</span></h3>
         <p class="en">Songwriting, production, vocalist casting, mix, master and release. One team, start to finish.</p><p class="zh" hidden>詞曲、製作、歌手選角、混音母帶與發行設定，同一個團隊從頭做到尾。</p>
-                <ol class="pkg-path" aria-label="Included: Write, Produce, Vocal, Mix, Master, Release"><li class="on"><i></i><span class="en">Write</span><span class="zh" hidden>詞曲</span></li><li class="on"><i></i><span class="en">Produce</span><span class="zh" hidden>製作</span></li><li class="on"><i></i><span class="en">Vocal</span><span class="zh" hidden>人聲</span></li><li class="on"><i></i><span class="en">Mix</span><span class="zh" hidden>混音</span></li><li class="on"><i></i><span class="en">Master</span><span class="zh" hidden>母帶</span></li><li class="on"><i></i><span class="en">Release</span><span class="zh" hidden>發行</span></li></ol>
+                <div class="pkg-meter" role="img" aria-label="Included: Write, Produce, Vocal, Mix, Master, Release"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></div>
         <span class="pkg-price"><span class="en">By quote</span><span class="zh" hidden>依案報價</span></span>
       </div>
       <div class="pkg pkg-big">
         <span class="pkg-n">04</span>
         <h3><span class="en">Score for Screen</span><span class="zh" hidden>影視與遊戲配樂</span></h3>
         <p class="en">Original score for film, trailers, games and immersive media, delivered to picture.</p><p class="zh" hidden>為電影、預告、遊戲與沉浸式作品原創配樂，對畫面交付。</p>
-                <ol class="pkg-path" aria-label="Included: Write, Produce, Mix, Master, Release"><li class="on"><i></i><span class="en">Write</span><span class="zh" hidden>詞曲</span></li><li class="on"><i></i><span class="en">Produce</span><span class="zh" hidden>製作</span></li><li class=""><i></i><span class="en">Vocal</span><span class="zh" hidden>人聲</span></li><li class="on"><i></i><span class="en">Mix</span><span class="zh" hidden>混音</span></li><li class="on"><i></i><span class="en">Master</span><span class="zh" hidden>母帶</span></li><li class="on"><i></i><span class="en">Release</span><span class="zh" hidden>發行</span></li></ol>
+                <div class="pkg-meter" role="img" aria-label="Included: Write, Produce, Mix, Master, Release"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i></div>
         <span class="pkg-price"><span class="en">By quote</span><span class="zh" hidden>依案報價</span></span>
       </div>
       <p class="pkg-note"><span class="en">50% deposit to begin · two revision rounds included · full rate card on request.</span><span class="zh" hidden>開工前付 50% 訂金 · 含兩輪修改 · 完整價目表請來信索取。</span> <a href="mailto:A8RECORDINGNYC@GMAIL.COM?subject=A8%20rate%20card"><span class="en">Ask for a quote →</span><span class="zh" hidden>索取報價 →</span></a></p>
