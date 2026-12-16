@@ -1118,7 +1118,7 @@
   #services .wrap{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:24px;align-items:start;}
 
   /* headline: the section label becomes the dominant element, with a misregistered second ink */
-  #services .section-label{grid-column:1/7;margin:-10px 0 0;font-family:var(--display,'Anton'),'Anton','Noto Sans TC',sans-serif;font-weight:400;font-size:clamp(66px,7.2vw,104px);line-height:.88;letter-spacing:.005em;text-transform:uppercase;color:var(--ink);text-shadow:3px 2px 0 var(--ink2);}
+  #services .section-label{grid-column:1/7;margin:3px 0 0;font-family:var(--display,'Anton'),'Anton','Noto Sans TC',sans-serif;font-weight:400;font-size:clamp(66px,7.2vw,104px);line-height:.88;letter-spacing:.005em;text-transform:uppercase;color:var(--ink);text-shadow:3px 2px 0 var(--ink2);}
   #services .section-label .zh{font-family:'Noto Sans TC',sans-serif;font-weight:700;font-size:.62em;letter-spacing:.02em;line-height:1.1;}
   #services .section-label::after{content:"";display:block;width:132px;height:136px;margin-top:38px;background:url(assets/identity/a8-plate-cone.webp) center/100% 100%;
     -webkit-mask:radial-gradient(circle at 47% 52%,#000 0 53px,transparent 54.5px);mask:radial-gradient(circle at 47% 52%,#000 0 53px,transparent 54.5px);}
@@ -1192,14 +1192,14 @@
   #services > .wrap{position:relative;z-index:1;}
 
   /* emblem: the identity cone, nearly as tall as the headline block, set behind the word like the other sections' plates */
-  #services .section-label{position:relative;}
+  #services .section-label{position:relative;width:max-content;max-width:100%;justify-self:start;align-self:start;}
   #services .section-label::after{content:"" !important;display:block !important;position:absolute;z-index:-1;margin:0 !important;flex:none;
-    width:clamp(240px,24vw,340px) !important;height:clamp(247px,24.7vw,350px) !important;left:clamp(96px,12vw,176px);top:50%;transform:translateY(-44%) rotate(-8deg);
+    width:clamp(240px,24vw,340px) !important;height:clamp(247px,24.7vw,350px) !important;left:50%;top:50%;transform:translate(-47%,-52%) rotate(-8deg);
     opacity:.34;mix-blend-mode:multiply;
     -webkit-mask:radial-gradient(circle at 47% 52%,#000 0 45.5%,transparent 46.5%) !important;mask:radial-gradient(circle at 47% 52%,#000 0 45.5%,transparent 46.5%) !important;}
   @media(max-width:900px){
     #services .section-label{display:block !important;}
-    #services .section-label::after{width:190px !important;height:196px !important;left:auto;right:-18px;top:50%;}
+    #services .section-label::after{width:190px !important;height:196px !important;left:50%;right:auto;top:50%;}
   }
 
 </style>
