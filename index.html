@@ -1191,6 +1191,17 @@
   @keyframes waveBreath{from{scale:1 1}to{scale:1 .82}}
   #services > .wrap{position:relative;z-index:1;}
 
+  /* emblem: the identity cone, nearly as tall as the headline block, set behind the word like the other sections' plates */
+  #services .section-label{position:relative;}
+  #services .section-label::after{content:"" !important;display:block !important;position:absolute;z-index:-1;margin:0 !important;flex:none;
+    width:clamp(240px,24vw,340px) !important;height:clamp(247px,24.7vw,350px) !important;left:clamp(96px,12vw,176px);top:50%;transform:translateY(-44%) rotate(-8deg);
+    opacity:.34;mix-blend-mode:multiply;
+    -webkit-mask:radial-gradient(circle at 47% 52%,#000 0 45.5%,transparent 46.5%) !important;mask:radial-gradient(circle at 47% 52%,#000 0 45.5%,transparent 46.5%) !important;}
+  @media(max-width:900px){
+    #services .section-label{display:block !important;}
+    #services .section-label::after{width:190px !important;height:196px !important;left:auto;right:-18px;top:50%;}
+  }
+
 </style>
 </head>
 <body>
