@@ -1137,6 +1137,31 @@
   @media(max-width:560px){.packages{grid-template-columns:1fr;gap:10px;}.pkg,.pkg:nth-of-type(n){min-height:0;}}
   @media(prefers-reduced-motion:reduce){.pkg,.pkg::before{transition:none;}}
 
+  /* packages v3: a light "rate sheet" panel breaking the dark page */
+  .packages{--ink:#121211;--ink2:#4a4944;--paper:#F2F1EC;background:var(--paper);color:var(--ink);gap:0;padding:28px 28px 22px;border-radius:3px;box-shadow:0 30px 80px -30px rgba(0,0,0,.7);position:relative;}
+  .packages::after{content:"A8 / RATE SHEET 2027";position:absolute;right:28px;top:30px;font-family:var(--mono);font-size:10px;letter-spacing:.28em;color:var(--ink2);}
+  .pkg-head{color:var(--ink);padding-bottom:18px;border-bottom:2px solid var(--ink);margin-bottom:0;}
+  .pkg,.pkg:nth-of-type(n){background:transparent;-webkit-backdrop-filter:none;backdrop-filter:none;border:0;border-right:1px dashed rgba(18,18,17,.28);border-radius:0;padding:22px 22px 20px;min-height:230px;}
+  .pkg:nth-of-type(4){border-right:0;}
+  .pkg::before{display:none;}
+  .pkg:hover{transform:none;background:rgba(18,18,17,.04);}
+  .pkg-n{color:var(--ink2);}
+  .pkg h3{color:var(--ink);font-size:20px;}
+  .pkg p{color:var(--ink2);}
+  .pkg-price{color:var(--ink);align-self:flex-start;background:linear-gradient(transparent 52%,#F0E000 52%,#F0E000 92%,transparent 92%);padding:0 4px;margin-left:-4px;}
+  .pkg-price small{color:var(--ink2);}
+  .pkg-big .pkg-price{color:var(--ink);font-weight:700;background:#F0E000;padding:7px 10px 6px;margin-left:0;border-radius:2px;}
+  .pkg-note{color:var(--ink2);border-top:1px solid rgba(18,18,17,.2);padding-top:14px;margin-top:4px;}
+  .pkg-note a{color:var(--ink);font-weight:700;background:#F0E000;padding:3px 8px;border-radius:2px;}
+  .pkg-note a:hover{text-decoration:none;filter:brightness(.95);}
+  @media(max-width:900px){.pkg:nth-of-type(2){border-right:0;}.pkg:nth-of-type(1),.pkg:nth-of-type(2){border-bottom:1px dashed rgba(18,18,17,.28);}}
+  @media(max-width:560px){.packages{padding:22px 18px 18px;}.packages::after{display:none;}.pkg,.pkg:nth-of-type(n){border-right:0;border-bottom:1px dashed rgba(18,18,17,.28);padding:20px 0;}.pkg:nth-of-type(4){border-bottom:0;}}
+
+  .pkg-price{background:none;padding:0;margin-left:0;}
+  .pkg-price b{font-weight:700;background:linear-gradient(transparent 58%,#F0E000 58%,#F0E000 94%,transparent 94%);padding:0 3px;}
+  .pkg-big .pkg-price{background:#F0E000;padding:7px 10px 6px;}
+  @media(max-width:560px){.pkg p{flex:none;}.pkg-price{margin-top:8px;}}
+
 </style>
 </head>
 <body>
@@ -1539,13 +1564,13 @@
         <span class="pkg-n">01</span>
         <h3><span class="en">Mix &amp; Master</span><span class="zh" hidden>混音與母帶</span></h3>
         <p class="en">One song, mixed and mastered for release. Two revision rounds included.</p><p class="zh" hidden>單曲混音與母帶，交付可直接發行的檔案，含兩輪修改。</p>
-        <span class="pkg-price"><span class="en"><small>From</small> $450<small> / song</small></span><span class="zh" hidden><small>每首</small> $450<small> 起</small></span></span>
+        <span class="pkg-price"><span class="en"><small>From</small> <b>$450</b><small> / song</small></span><span class="zh" hidden><small>每首</small> <b>$450</b><small> 起</small></span></span>
       </div>
       <div class="pkg">
         <span class="pkg-n">02</span>
         <h3><span class="en">Production</span><span class="zh" hidden>編曲製作</span></h3>
         <p class="en">Your demo, arranged and fully produced, with mix and master included.</p><p class="zh" hidden>從你的 Demo 出發，完整編曲製作，含混音與母帶。</p>
-        <span class="pkg-price"><span class="en"><small>From</small> $1,500<small> / song</small></span><span class="zh" hidden><small>每首</small> $1,500<small> 起</small></span></span>
+        <span class="pkg-price"><span class="en"><small>From</small> <b>$1,500</b><small> / song</small></span><span class="zh" hidden><small>每首</small> <b>$1,500</b><small> 起</small></span></span>
       </div>
       <div class="pkg pkg-big">
         <span class="pkg-n">03</span>
