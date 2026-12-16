@@ -1207,6 +1207,11 @@
   @keyframes emblemBreath{from{scale:1}to{scale:1.035}}
   @media(prefers-reduced-motion:reduce){.topbar,.topbar *{transition:none !important;}}
 
+  /* dark sections: the same print screen as the yellow band, inverted and faint, so the whole site shares one ink */
+  body::after{content:"";position:fixed;inset:0;z-index:70;pointer-events:none;
+    background:url(assets/identity/ink-dust.webp) 0 0/350px 350px repeat;opacity:.13;}
+  footer{position:relative;}
+
 </style>
 </head>
 <body>
