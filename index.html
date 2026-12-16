@@ -1104,73 +1104,81 @@
   #work .artist-name::before{content:"";display:inline-block;width:18px;height:1px;background:currentColor;opacity:.5;vertical-align:middle;margin-right:10px;}
   #work .artist-name .cjk-alt{display:inline;font-size:12px;margin:0 0 0 8px;letter-spacing:.08em;}
 
-  /* SERVICES = yellow band: the inverse of the dark Work section. Black ink on A8 yellow, waveform edges,
-     packages as dark blocks (the hero's dark tiles in a yellow frame, turned around). */
-  #services{--ink:#0D0D0C;--accent:#0D0D0C;--text:#0D0D0C;--muted:rgba(13,13,12,.8);--muted-dim:rgba(13,13,12,.7);--bg:#F0E000;
-    color:var(--ink);padding:132px 0 140px;border:0;
+  /* SERVICES = yellow band, set like a record-sleeve back cover: one huge headline, credits-style lists,
+     serif prices, ink that behaves like print. Inverse of the dark Work section. */
+  #services{--ink:#0D0D0C;--accent:#0D0D0C;--text:#0D0D0C;--muted:rgba(13,13,12,.82);--muted-dim:rgba(13,13,12,.72);--bg:#F0E000;--ink2:#FF4F6E;
+    color:var(--ink);padding:150px 0 150px;border:0;
     background:url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%221260%22 height=%2248%22%3E%3Cpath d=%22M2 48v-21M9 48v-37M16 48v-18M23 48v-29M30 48v-16M37 48v-19M44 48v-31M51 48v-16M58 48v-23M65 48v-19M72 48v-18M79 48v-19M86 48v-15M93 48v-24M100 48v-14M107 48v-16M114 48v-13M121 48v-18M128 48v-22M135 48v-32M142 48v-22M149 48v-17M156 48v-20M163 48v-34M170 48v-15M177 48v-25M184 48v-19M191 48v-22M198 48v-15M205 48v-17M212 48v-13M219 48v-12M226 48v-11M233 48v-8M240 48v-5M247 48v-5M254 48v-5M261 48v-4M268 48v-4M275 48v-6M282 48v-6M289 48v-8M296 48v-11M303 48v-9M310 48v-11M317 48v-18M324 48v-12M331 48v-21M338 48v-13M345 48v-22M352 48v-23M359 48v-27M366 48v-26M373 48v-20M380 48v-15M387 48v-14M394 48v-19M401 48v-18M408 48v-12M415 48v-22M422 48v-17M429 48v-19M436 48v-14M443 48v-14M450 48v-12M457 48v-17M464 48v-17M471 48v-21M478 48v-22M485 48v-33M492 48v-36M499 48v-21M506 48v-27M513 48v-21M520 48v-34M527 48v-41M534 48v-22M541 48v-34M548 48v-22M555 48v-15M562 48v-28M569 48v-18M576 48v-14M583 48v-15M590 48v-12M597 48v-12M604 48v-10M611 48v-9M618 48v-9M625 48v-7M632 48v-7M639 48v-7M646 48v-7M653 48v-10M660 48v-10M667 48v-14M674 48v-13M681 48v-16M688 48v-20M695 48v-11M702 48v-10M709 48v-12M716 48v-15M723 48v-16M730 48v-18M737 48v-13M744 48v-18M751 48v-8M758 48v-14M765 48v-9M772 48v-13M779 48v-7M786 48v-13M793 48v-12M800 48v-15M807 48v-13M814 48v-11M821 48v-21M828 48v-17M835 48v-13M842 48v-24M849 48v-24M856 48v-25M863 48v-20M870 48v-20M877 48v-32M884 48v-29M891 48v-21M898 48v-29M905 48v-35M912 48v-34M919 48v-27M926 48v-24M933 48v-22M940 48v-18M947 48v-16M954 48v-18M961 48v-13M968 48v-19M975 48v-18M982 48v-16M989 48v-10M996 48v-13M1003 48v-14M1010 48v-11M1017 48v-21M1024 48v-20M1031 48v-17M1038 48v-21M1045 48v-14M1052 48v-15M1059 48v-19M1066 48v-21M1073 48v-19M1080 48v-11M1087 48v-16M1094 48v-18M1101 48v-14M1108 48v-14M1115 48v-12M1122 48v-7M1129 48v-6M1136 48v-6M1143 48v-6M1150 48v-5M1157 48v-6M1164 48v-7M1171 48v-7M1178 48v-9M1185 48v-13M1192 48v-14M1199 48v-12M1206 48v-21M1213 48v-14M1220 48v-19M1227 48v-31M1234 48v-31M1241 48v-22M1248 48v-22M1255 48v-29%22 stroke=%22%23F0E000%22 stroke-width=%224%22/%3E%3C/svg%3E") left top/1260px 48px repeat-x,url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%221260%22 height=%2248%22%3E%3Cpath d=%22M2 0v21M9 0v37M16 0v18M23 0v29M30 0v16M37 0v19M44 0v31M51 0v16M58 0v23M65 0v19M72 0v18M79 0v19M86 0v15M93 0v24M100 0v14M107 0v16M114 0v13M121 0v18M128 0v22M135 0v32M142 0v22M149 0v17M156 0v20M163 0v34M170 0v15M177 0v25M184 0v19M191 0v22M198 0v15M205 0v17M212 0v13M219 0v12M226 0v11M233 0v8M240 0v5M247 0v5M254 0v5M261 0v4M268 0v4M275 0v6M282 0v6M289 0v8M296 0v11M303 0v9M310 0v11M317 0v18M324 0v12M331 0v21M338 0v13M345 0v22M352 0v23M359 0v27M366 0v26M373 0v20M380 0v15M387 0v14M394 0v19M401 0v18M408 0v12M415 0v22M422 0v17M429 0v19M436 0v14M443 0v14M450 0v12M457 0v17M464 0v17M471 0v21M478 0v22M485 0v33M492 0v36M499 0v21M506 0v27M513 0v21M520 0v34M527 0v41M534 0v22M541 0v34M548 0v22M555 0v15M562 0v28M569 0v18M576 0v14M583 0v15M590 0v12M597 0v12M604 0v10M611 0v9M618 0v9M625 0v7M632 0v7M639 0v7M646 0v7M653 0v10M660 0v10M667 0v14M674 0v13M681 0v16M688 0v20M695 0v11M702 0v10M709 0v12M716 0v15M723 0v16M730 0v18M737 0v13M744 0v18M751 0v8M758 0v14M765 0v9M772 0v13M779 0v7M786 0v13M793 0v12M800 0v15M807 0v13M814 0v11M821 0v21M828 0v17M835 0v13M842 0v24M849 0v24M856 0v25M863 0v20M870 0v20M877 0v32M884 0v29M891 0v21M898 0v29M905 0v35M912 0v34M919 0v27M926 0v24M933 0v22M940 0v18M947 0v16M954 0v18M961 0v13M968 0v19M975 0v18M982 0v16M989 0v10M996 0v13M1003 0v14M1010 0v11M1017 0v21M1024 0v20M1031 0v17M1038 0v21M1045 0v14M1052 0v15M1059 0v19M1066 0v21M1073 0v19M1080 0v11M1087 0v16M1094 0v18M1101 0v14M1108 0v14M1115 0v12M1122 0v7M1129 0v6M1136 0v6M1143 0v6M1150 0v5M1157 0v6M1164 0v7M1171 0v7M1178 0v9M1185 0v13M1192 0v14M1199 0v12M1206 0v21M1213 0v14M1220 0v19M1227 0v31M1234 0v31M1241 0v22M1248 0v22M1255 0v29%22 stroke=%22%23F0E000%22 stroke-width=%224%22/%3E%3C/svg%3E") left bottom/1260px 48px repeat-x,
       linear-gradient(180deg,transparent 0 47px,#F4E70A 47px,#EADB00 62%,#E2D200 calc(100% - 47px),transparent calc(100% - 47px));}
-  #services::after{content:"";display:block;position:absolute;z-index:-1;inset:47px 0;right:0;left:0;width:auto;height:auto;top:47px;bottom:47px;
-    pointer-events:none;mix-blend-mode:multiply;opacity:.78;
-    background:radial-gradient(circle,rgba(13,13,12,.062) .75px,transparent .85px) 0 0/4px 4px,
-      url(assets/identity/grain.png) 0 0/190px 190px repeat;}
-  #services::before{width:430px !important;height:442px !important;left:auto !important;right:-96px !important;top:auto !important;bottom:-128px !important;
-    background-image:url(assets/identity/a8-plate-cone.webp) !important;background-size:100% 100% !important;
-    filter:none !important;mix-blend-mode:normal !important;opacity:.42 !important;animation:none !important;transform:none !important;
-    -webkit-mask:radial-gradient(circle at 215px 221px,#000 0 202px,transparent 206px) !important;
-    mask:radial-gradient(circle at 215px 221px,#000 0 202px,transparent 206px) !important;}
-  #services .section-label{color:var(--ink);}
-  #services .services-grid::before{height:2px;top:4.5px;background:linear-gradient(90deg,var(--ink),rgba(13,13,12,.25));}
-  #services .services-grid::after{background:radial-gradient(closest-side,rgba(13,13,12,.9),rgba(13,13,12,0));}
-  #services .svc::before{background:#F0E000;box-shadow:inset 0 0 0 2px var(--ink);}
-  #services .svc:hover::before{background:var(--ink);}
-  #services .svc h3{font-size:15px;font-weight:800;color:var(--ink);}
-  #services .svc p{color:var(--muted);font-weight:500;}
-  @media(max-width:900px){
-    #services{padding:104px 0 112px;}
-    #services .services-grid::before{width:2px;height:auto;left:4.5px;top:6px;background:linear-gradient(180deg,var(--ink),rgba(13,13,12,.25));}
-    #services .services-grid::after{background:radial-gradient(closest-side,rgba(13,13,12,.9),rgba(13,13,12,0));}
-    #services::before{width:330px !important;height:339px !important;right:-132px !important;top:auto !important;bottom:-104px !important;opacity:.16 !important;
-      -webkit-mask:radial-gradient(circle at 165px 170px,#000 0 155px,transparent 159px) !important;mask:radial-gradient(circle at 165px 170px,#000 0 155px,transparent 159px) !important;}
-  }
+  #services::before{display:none !important;}
+  /* ink layer: varying halftone screen + paper tooth, heavier ink at the sheet edges */
+  #services::after{content:"";display:block;position:absolute;z-index:-1;left:0;right:0;top:47px;bottom:47px;width:auto;height:auto;pointer-events:none;mix-blend-mode:multiply;
+    background:linear-gradient(90deg,rgba(13,13,12,.09),transparent 7%,transparent 93%,rgba(13,13,12,.09)),
+      linear-gradient(180deg,rgba(13,13,12,.07),transparent 12%,transparent 86%,rgba(13,13,12,.1)),
+      url(assets/identity/ink-screen.webp) 0 0/700px 700px repeat;}
+  #services .wrap{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:24px;align-items:start;}
 
-  /* packages: no containers — a rate sheet set straight on the yellow */
-  .packages{display:block;margin-top:92px;}
-  .pkg-head{margin:0;padding:0 0 14px;font-family:var(--mono);font-size:11px;font-weight:400;letter-spacing:.3em;text-transform:uppercase;color:var(--ink);border-bottom:3px solid var(--ink);}
-  .pkg{display:grid;grid-template-columns:46px minmax(0,1fr) 168px minmax(200px,auto);column-gap:30px;align-items:baseline;
-    padding:26px 0 24px;border-bottom:1.5px solid rgba(13,13,12,.85);background:none;border-radius:0;min-height:0;}
-  .pkg-n{grid-column:1;grid-row:1/3;font-family:var(--mono);font-size:11px;letter-spacing:.14em;color:rgba(13,13,12,.55);}
-  .pkg h3{grid-column:2;grid-row:1;margin:0 0 6px;font-family:var(--body);font-size:clamp(20px,1.85vw,27px);font-weight:800;letter-spacing:-.015em;text-transform:uppercase;color:var(--ink);line-height:1.1;}
-  .pkg p{grid-column:2;grid-row:2;margin:0;max-width:46ch;font-size:14px;font-weight:500;line-height:1.5;color:rgba(13,13,12,.75);}
-  .pkg-meter{grid-column:3;grid-row:1/3;align-self:center;display:grid;grid-template-columns:repeat(12,1fr);gap:3px;align-items:end;margin:0;padding:0;border:0;}
-  .pkg-meter i{border-radius:0;background:rgba(13,13,12,.17);transform-origin:bottom;}
-  .pkg-meter i.on{background:var(--ink);box-shadow:none;}
-  .pkg-meter i:nth-child(1){height:7px}.pkg-meter i:nth-child(2){height:8px}.pkg-meter i:nth-child(3){height:9px}.pkg-meter i:nth-child(4){height:10px}.pkg-meter i:nth-child(5){height:11px}.pkg-meter i:nth-child(6){height:12px}.pkg-meter i:nth-child(7){height:13px}.pkg-meter i:nth-child(8){height:14px}.pkg-meter i:nth-child(9){height:15px}.pkg-meter i:nth-child(10){height:16px}.pkg-meter i:nth-child(11){height:17px}.pkg-meter i:nth-child(12){height:18px}
-  .pkg-price{grid-column:4;grid-row:1/3;align-self:center;justify-self:end;text-align:right;margin:0;padding:0;background:none;border:0;
-    font-family:var(--body);font-size:clamp(26px,3.1vw,44px);font-weight:800;letter-spacing:-.03em;line-height:1;color:var(--ink);text-shadow:none;white-space:nowrap;}
-  .pkg-price > span{display:block;}
+  /* headline: the section label becomes the dominant element, with a misregistered second ink */
+  #services .section-label{grid-column:1/7;margin:-10px 0 0;font-family:var(--display,'Anton'),'Anton','Noto Sans TC',sans-serif;font-weight:400;font-size:clamp(76px,10.4vw,150px);line-height:.86;letter-spacing:-.005em;text-transform:uppercase;color:var(--ink);text-shadow:4px 3px 0 var(--ink2);}
+  #services .section-label .zh{font-family:'Noto Sans TC',sans-serif;font-weight:700;font-size:.62em;letter-spacing:.02em;line-height:1.1;}
+  #services .section-label::after{content:"";display:block;width:132px;height:136px;margin-top:38px;background:url(assets/identity/a8-plate-cone.webp) center/100% 100%;
+    -webkit-mask:radial-gradient(circle at 47% 52%,#000 0 53px,transparent 54.5px);mask:radial-gradient(circle at 47% 52%,#000 0 53px,transparent 54.5px);}
+
+  /* services: sleeve credits, two columns */
+  #services .services-grid{grid-column:7/13;display:grid;grid-template-columns:1fr 1fr;gap:0 28px;padding:0;margin:0;border:0;counter-reset:svc;}
+  #services .services-grid::before,#services .services-grid::after{display:none;}
+  #services .svc{padding:14px 0 30px;border:0;border-top:1.5px solid var(--ink);background:none;counter-increment:svc;}
+  #services .svc::before{content:counter(svc,decimal-leading-zero);position:static;display:block;width:auto;height:auto;margin:0 0 12px;border-radius:0;background:none;box-shadow:none;transform:none;
+    font-family:var(--mono);font-size:10.5px;letter-spacing:.16em;color:var(--muted-dim);}
+  #services .svc:hover::before{background:none;transform:none;}
+  #services .svc h3{font-size:17px;font-weight:800;letter-spacing:-.01em;line-height:1.25;margin:0 0 7px;color:var(--ink);}
+  #services .svc p{font-size:13.5px;line-height:1.55;font-weight:500;color:var(--muted);max-width:30ch;}
+
+  /* packages: a rate sheet — display names, serif prices, the rule under each row is its level */
+  .packages{grid-column:1/-1;display:block;margin-top:96px;}
+  .pkg-head{margin:0;padding:0 0 18px;font-family:'Instrument Serif',serif;font-style:italic;font-weight:400;font-size:clamp(38px,3.9vw,56px);line-height:1;letter-spacing:-.01em;text-transform:none;color:var(--ink);border-bottom:3px solid var(--ink);}
+  .pkg-head .zh{font-family:'Noto Sans TC',sans-serif;font-style:normal;font-weight:700;font-size:.7em;}
+  .pkg{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:24px;align-items:end;padding:30px 0 0;background:none;border:0;min-height:0;}
+  .pkg-n{grid-column:1/2;grid-row:1;align-self:start;padding-top:8px;font-family:var(--mono);font-size:10.5px;letter-spacing:.16em;color:var(--muted-dim);}
+  .pkg h3{grid-column:2/7;grid-row:1;margin:0;font-family:var(--display,'Anton'),'Anton','Noto Sans TC',sans-serif;font-weight:400;font-size:clamp(34px,3.9vw,56px);line-height:.95;letter-spacing:.005em;text-transform:uppercase;color:var(--ink);}
+  .pkg h3 .zh{font-family:var(--body);font-weight:800;letter-spacing:0;font-size:.74em;line-height:1.2;}
+  .pkg p{grid-column:7/10;grid-row:1;margin:0;padding-bottom:4px;font-size:13.5px;font-weight:500;line-height:1.5;color:var(--muted);}
+  .pkg-price{grid-column:10/13;grid-row:1;justify-self:end;text-align:right;margin:0;padding:0;background:none;border:0;white-space:nowrap;
+    font-family:'Instrument Serif',serif;font-style:italic;font-weight:400;font-size:clamp(42px,4.6vw,66px);line-height:.9;letter-spacing:-.01em;color:var(--ink);text-shadow:none;}
   .pkg-price > span[hidden]{display:none;}
-  .pkg-price b{font-weight:800;}
-  .pkg-price small{font-family:var(--mono);font-size:10.5px;font-weight:400;letter-spacing:.2em;text-transform:uppercase;color:rgba(13,13,12,.6);}
-  .pkg-big .pkg-price{font-family:var(--mono);font-size:clamp(13px,1.15vw,16px);font-weight:400;letter-spacing:.24em;text-transform:uppercase;}
-  .pkg-note{margin:0;padding:22px 0 0;font-size:13.5px;font-weight:500;color:rgba(13,13,12,.78);}
-  .pkg-note a{color:var(--ink);font-weight:800;text-decoration:none;border-bottom:2px solid var(--ink);padding-bottom:1px;margin-left:8px;white-space:nowrap;}
+  .pkg-price b{font-weight:400;}
+  .pkg-price small{font-family:var(--mono);font-style:normal;font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted-dim);vertical-align:.5em;}
+  .pkg-price .zh{font-style:normal;}
+  .pkg-big .pkg-price{font-size:clamp(30px,3.1vw,44px);}
+  .pkg-big .pkg-price .zh{font-family:'Noto Sans TC',sans-serif;font-weight:700;font-size:.62em;letter-spacing:.06em;}
+  .pkg-meter{grid-column:1/-1;grid-row:2;display:block;height:7px;margin:22px 0 0;padding:0;border:0;
+    background:linear-gradient(90deg,var(--ink) var(--lvl),rgba(13,13,12,.2) var(--lvl));}
+  .pkg-note{display:flex;justify-content:space-between;align-items:baseline;gap:24px;flex-wrap:wrap;margin:0;padding:30px 0 0;font-size:13.5px;font-weight:500;color:var(--muted);}
+  .pkg-note a{font-family:'Instrument Serif',serif;font-style:italic;font-size:30px;line-height:1;color:var(--ink);text-decoration:none;border-bottom:2px solid var(--ink);padding-bottom:3px;white-space:nowrap;}
+  .pkg-note a .zh{font-family:'Noto Sans TC',sans-serif;font-style:normal;font-weight:700;font-size:.68em;}
   .pkg-note a:hover{background:var(--ink);color:#F0E000;}
-  @media(max-width:860px){
-    .packages{margin-top:64px;}
-    .pkg{grid-template-columns:34px minmax(0,1fr) auto;column-gap:16px;row-gap:14px;padding:22px 0 20px;}
-    .pkg-n{grid-row:1;}
-    .pkg h3{grid-column:2/4;font-size:clamp(19px,5.4vw,24px);}
-    .pkg p{grid-column:2/4;grid-row:2;max-width:none;}
-    .pkg-meter{grid-column:2/4;grid-row:3;width:100%;}
-    .pkg-price{grid-column:2/4;grid-row:4;justify-self:start;text-align:left;font-size:clamp(26px,9vw,38px);margin-top:4px;}
-    .pkg-price small{letter-spacing:.14em;}
-    .pkg-big .pkg-price{font-size:12.5px;}
+
+  @media(max-width:900px){
+    #services{padding:112px 0 116px;}
+    #services .wrap{display:block;}
+    #services .section-label{font-size:clamp(56px,17.5vw,110px);text-shadow:3px 2px 0 var(--ink2);margin:0 0 34px;display:flex;justify-content:space-between;align-items:flex-end;gap:16px;}
+    #services .section-label::after{flex:none;width:72px;height:74px;margin:0 0 4px;-webkit-mask:radial-gradient(circle at 47% 52%,#000 0 28.5px,transparent 30px);mask:radial-gradient(circle at 47% 52%,#000 0 28.5px,transparent 30px);}
+    #services .services-grid{grid-template-columns:1fr 1fr;gap:0 18px;padding:0;}
+    #services .svc{padding:12px 0 24px;}
+    #services .svc::before{position:static;top:auto;left:auto;}
+    #services .svc h3{font-size:15.5px;}
+    #services .svc p{font-size:13px;}
+    .packages{margin-top:76px;}
+    .pkg{grid-template-columns:30px minmax(0,1fr);column-gap:10px;padding-top:24px;}
+    .pkg-n{grid-column:1;padding-top:5px;}
+    .pkg h3{grid-column:2;font-size:clamp(32px,10.5vw,46px);}
+    .pkg p{grid-column:2;grid-row:2;padding:10px 0 0;max-width:34ch;}
+    .pkg-price{grid-column:2;grid-row:3;justify-self:start;text-align:left;margin-top:14px;font-size:clamp(42px,13vw,56px);}
+    .pkg-big .pkg-price{font-size:32px;}
+    .pkg-meter{grid-row:4;margin-top:18px;}
+    .pkg-note a{font-size:26px;}
   }
-  @media(prefers-reduced-motion:no-preference){
-    .pkg-meter i.on{animation:segIn .5s cubic-bezier(.2,.8,.2,1) both;animation-timeline:view();animation-range:entry 10% cover 35%;}
-    @keyframes segIn{from{transform:scaleY(.15);opacity:.25}to{transform:scaleY(1);opacity:1}}
-  }
+  @media(max-width:480px){#services .services-grid{grid-template-columns:1fr;}#services .svc p{max-width:none;}}
 
 </style>
 </head>
@@ -1574,28 +1582,28 @@
         <span class="pkg-n">01</span>
         <h3><span class="en">Mix &amp; Master</span><span class="zh" hidden>混音與母帶</span></h3>
         <p class="en">One song, mixed and mastered for release. Two revision rounds included.</p><p class="zh" hidden>單曲混音與母帶，交付可直接發行的檔案，含兩輪修改。</p>
-                <div class="pkg-meter" role="img" aria-label="Included: Mix, Master"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i></div>
+                <div class="pkg-meter" role="img" aria-label="Included: Mix, Master" style="--lvl:33%"></div>
         <span class="pkg-price"><span class="en"><small>From</small> <b>$450</b><small> / song</small></span><span class="zh" hidden><small>每首</small> <b>$450</b><small> 起</small></span></span>
       </div>
       <div class="pkg">
         <span class="pkg-n">02</span>
         <h3><span class="en">Production</span><span class="zh" hidden>編曲製作</span></h3>
         <p class="en">Your demo, arranged and fully produced, with mix and master included.</p><p class="zh" hidden>從你的 Demo 出發，完整編曲製作，含混音與母帶。</p>
-                <div class="pkg-meter" role="img" aria-label="Included: Produce, Mix, Master"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i></div>
+                <div class="pkg-meter" role="img" aria-label="Included: Produce, Mix, Master" style="--lvl:50%"></div>
         <span class="pkg-price"><span class="en"><small>From</small> <b>$1,500</b><small> / song</small></span><span class="zh" hidden><small>每首</small> <b>$1,500</b><small> 起</small></span></span>
       </div>
       <div class="pkg pkg-big">
         <span class="pkg-n">03</span>
         <h3><span class="en">Demo to Release</span><span class="zh" hidden>從 Demo 到發行</span></h3>
         <p class="en">Songwriting, production, vocalist casting, mix, master and release. One team, start to finish.</p><p class="zh" hidden>詞曲、製作、歌手選角、混音母帶與發行設定，同一個團隊從頭做到尾。</p>
-                <div class="pkg-meter" role="img" aria-label="Included: Write, Produce, Vocal, Mix, Master, Release"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></div>
+                <div class="pkg-meter" role="img" aria-label="Included: Write, Produce, Vocal, Mix, Master, Release" style="--lvl:100%"></div>
         <span class="pkg-price"><span class="en">By quote</span><span class="zh" hidden>依案報價</span></span>
       </div>
       <div class="pkg pkg-big">
         <span class="pkg-n">04</span>
         <h3><span class="en">Score for Screen</span><span class="zh" hidden>影視與遊戲配樂</span></h3>
         <p class="en">Original score for film, trailers, games and immersive media, delivered to picture.</p><p class="zh" hidden>為電影、預告、遊戲與沉浸式作品原創配樂，對畫面交付。</p>
-                <div class="pkg-meter" role="img" aria-label="Included: Write, Produce, Mix, Master, Release"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i></div>
+                <div class="pkg-meter" role="img" aria-label="Included: Write, Produce, Mix, Master, Release" style="--lvl:83%"></div>
         <span class="pkg-price"><span class="en">By quote</span><span class="zh" hidden>依案報價</span></span>
       </div>
       <p class="pkg-note"><span class="en">50% deposit to begin · two revision rounds included · full rate card on request.</span><span class="zh" hidden>開工前付 50% 訂金 · 含兩輪修改 · 完整價目表請來信索取。</span> <a href="mailto:A8RECORDINGNYC@GMAIL.COM?subject=A8%20rate%20card"><span class="en">Ask for a quote →</span><span class="zh" hidden>索取報價 →</span></a></p>
