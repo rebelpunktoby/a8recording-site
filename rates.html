@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>A8 Rate Card</title>
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Manrope:wght@400;500;600;700&family=Space+Mono:wght@400&display=swap" rel="stylesheet">
+<style>
+  :root{--bg:#0D0D0C;--text:#F2F1EC;--muted:#ABAAA3;--dim:#96958E;--accent:#F0E000;--line:#2F2F2D;
+    --mono:'Space Mono',ui-monospace,monospace;--body:'Manrope',system-ui,sans-serif;}
+  *{box-sizing:border-box;}
+  body{margin:0;background:var(--bg);color:var(--text);font-family:var(--body);font-size:16px;line-height:1.55;-webkit-font-smoothing:antialiased;}
+  .wrap{max-width:980px;margin:0 auto;padding:56px 16px 72px;}
+  header{display:flex;justify-content:space-between;align-items:baseline;gap:16px;flex-wrap:wrap;border-bottom:1px solid var(--line);padding-bottom:22px;}
+  .brand{font-family:'Anton',sans-serif;font-size:22px;letter-spacing:.02em;text-decoration:none;color:var(--text);}
+  .brand i{color:var(--accent);font-style:normal;}
+  .tag{font-family:var(--mono);font-size:11px;letter-spacing:.28em;text-transform:uppercase;color:var(--dim);}
+  h1{font-size:clamp(30px,4.4vw,46px);line-height:1.05;letter-spacing:-.02em;margin:40px 0 10px;font-weight:700;}
+  .lede{color:var(--muted);max-width:56ch;margin:0 0 36px;}
+  table{width:100%;border-collapse:collapse;}
+  th{font-family:var(--mono);font-size:10.5px;font-weight:400;letter-spacing:.22em;text-transform:uppercase;color:var(--dim);text-align:left;padding:0 14px 12px 0;border-bottom:1px solid var(--line);}
+  td{padding:22px 14px 22px 0;border-bottom:1px solid var(--line);vertical-align:top;}
+  td.n{font-family:var(--mono);font-size:11px;color:var(--dim);width:40px;padding-top:26px;}
+  td.o b{display:block;font-size:19px;font-weight:600;margin-bottom:4px;}
+  td.o span{color:var(--muted);font-size:14.5px;}
+  td.p{font-family:var(--mono);font-size:14px;white-space:nowrap;color:var(--accent);text-align:right;}
+  td.p.r{color:var(--text);}
+  th.p{text-align:right;}
+  .rules{display:grid;grid-template-columns:repeat(3,1fr);gap:0;margin-top:44px;border:1px solid var(--line);}
+  .rules div{padding:20px 18px;border-right:1px solid var(--line);}
+  .rules div:last-child{border-right:0;}
+  .rules b{display:block;font-family:var(--mono);font-size:10.5px;font-weight:400;letter-spacing:.22em;text-transform:uppercase;color:var(--dim);margin-bottom:8px;}
+  .rules p{margin:0;font-size:14.5px;color:var(--text);}
+  .foot{margin-top:40px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;color:var(--muted);font-size:14px;}
+  .foot a{color:var(--accent);text-decoration:none;}
+  .foot a:hover{text-decoration:underline;}
+  @media(max-width:700px){
+    thead{display:none;}
+    tr{display:grid;grid-template-columns:32px 1fr;border-bottom:1px solid var(--line);padding:18px 0;}
+    td{border:0;padding:0;}
+    td.n{padding-top:4px;grid-row:span 3;}
+    td.p{text-align:left;padding-top:10px;}
+    td.p::before{content:attr(data-l);color:var(--dim);margin-right:10px;font-size:11px;letter-spacing:.1em;}
+    td.p.r{padding-top:4px;}
+    .rules{grid-template-columns:1fr;}
+    .rules div{border-right:0;border-bottom:1px solid var(--line);}
+    .rules div:last-child{border-bottom:0;}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <a class="brand" href="/">A8<i> ● </i>RECORDING</a>
+    <span class="tag">Rate card · 2027</span>
+  </header>
+
+  <h1>Packages and rates</h1>
+  <p class="lede">Prices in US dollars. Clients in Mexico and mainland China pay the regional rate, billed in local currency at the day's exchange rate.</p>
+
+  <table>
+    <thead><tr><th></th><th>Package</th><th class="p">Rate</th><th class="p">Mexico · China</th></tr></thead>
+    <tbody>
+      <tr><td class="n">01</td><td class="o"><b>Audition</b><span>Two-hour audio and video session for prescreens and recitals. Edited files within 3 days. Extra time at $150 an hour.</span></td><td class="p" data-l="Rate">$350</td><td class="p r" data-l="MX · CN">$250</td></tr>
+      <tr><td class="n">02</td><td class="o"><b>Finish</b><span>Mix and master for one song. Two revision rounds, release-ready files.</span></td><td class="p" data-l="Rate">$450</td><td class="p r" data-l="MX · CN">$320</td></tr>
+      <tr><td class="n">03</td><td class="o"><b>Produce</b><span>Arrangement and full production from your demo, then mixed and mastered.</span></td><td class="p" data-l="Rate">$1,500</td><td class="p r" data-l="MX · CN">$1,050</td></tr>
+      <tr><td class="n">04</td><td class="o"><b>Demo to Release</b><span>Brief, lyric and hook work, production, vocalist search, mix, master and release setup. The vocalist's fee is billed separately.</span></td><td class="p" data-l="Rate">$3,500 +</td><td class="p r" data-l="MX · CN">$2,500 +</td></tr>
+    </tbody>
+  </table>
+
+  <div class="rules">
+    <div><b>Deposit</b><p>50% to start. The balance is due before final files are delivered.</p></div>
+    <div><b>Revisions</b><p>Two rounds included in every package. Extra rounds are $60 each.</p></div>
+    <div><b>Scope</b><p>Anything beyond the package is quoted in writing before work starts.</p></div>
+  </div>
+
+  <div class="foot">
+    <span>Rates valid through 2027.</span>
+    <a href="mailto:A8RECORDINGNYC@GMAIL.COM?subject=A8%20booking">A8RECORDINGNYC@GMAIL.COM</a>
+  </div>
+</div>
+</body>
+</html>
