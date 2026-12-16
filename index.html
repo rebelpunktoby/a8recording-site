@@ -1187,7 +1187,7 @@
   /* emblem: the identity cone, nearly as tall as the headline block, set behind the word like the other sections' plates */
   #services .section-label{position:relative;width:max-content;max-width:100%;justify-self:start;align-self:start;}
   #services .section-label::after{content:"" !important;display:block !important;position:absolute;z-index:-1;margin:0 !important;flex:none;
-    width:clamp(240px,24vw,340px) !important;height:clamp(247px,24.7vw,350px) !important;left:50%;top:50%;transform:translate(-47%,-52%) rotate(-8deg);
+    width:clamp(240px,24vw,340px) !important;height:clamp(247px,24.7vw,350px) !important;left:50%;top:50%;transform:translate(-47%,-52%);
     opacity:.34;mix-blend-mode:multiply;
     -webkit-mask:radial-gradient(circle at 47% 52%,#000 0 45.5%,transparent 46.5%) !important;mask:radial-gradient(circle at 47% 52%,#000 0 45.5%,transparent 46.5%) !important;}
   @media(max-width:900px){
@@ -1196,6 +1196,17 @@
   }
 
   #work{border-bottom:0;}
+  /* topbar answers the page: yellow over the dark sections, black over the hero and the yellow Services band */
+  .topbar,.topbar .word,.topbar .nav-link,.topbar .lang-toggle,.topbar .cta-mini,.topbar .nav-wave path{transition:background-color .6s ease,color .6s ease,border-color .6s ease,stroke .6s ease;}
+  .topbar.is-yellow{--accent:#0D0D0C;--text:#0D0D0C;--muted:rgba(13,13,12,.82);--panel-line:rgba(13,13,12,.4);background:#F0E000;border-bottom-color:#0D0D0C;-webkit-backdrop-filter:none;backdrop-filter:none;}
+  .topbar.is-yellow .word,.topbar.is-yellow .nav-link{color:#0D0D0C;}
+  .topbar.is-yellow .lang-toggle{color:#0D0D0C;border-color:rgba(13,13,12,.55);}
+  .topbar.is-yellow .cta-mini{background:#0D0D0C;color:#F0E000;}
+  /* emblem: squared up behind the word, with a slow speaker breath */
+  @media(prefers-reduced-motion:no-preference){#services .section-label::after{animation:emblemBreath 7s ease-in-out infinite alternate;}}
+  @keyframes emblemBreath{from{scale:1}to{scale:1.035}}
+  @media(prefers-reduced-motion:reduce){.topbar,.topbar *{transition:none !important;}}
+
 </style>
 </head>
 <body>
@@ -1760,6 +1771,12 @@
       new IntersectionObserver(function(e){e[0].isIntersecting&&!document.hidden?start():stop();},{rootMargin:'100px'}).observe(sec);
       document.addEventListener('visibilitychange',function(){if(document.hidden)stop();else{var r=sec.getBoundingClientRect();if(r.bottom>0&&r.top<innerHeight)start();}});
     })();
+
+    // topbar colour: yellow over dark sections, black over hero and the yellow Services band
+    (function(){var bar=document.querySelector('header.topbar'),hero=document.querySelector('.hero'),sv=document.getElementById('services');if(!bar||!hero||!sv)return;
+      var tick=false;function set(){tick=false;var h=bar.offsetHeight,hb=hero.getBoundingClientRect().bottom,r=sv.getBoundingClientRect();
+        var overHero=hb>h+8,overSv=r.top<h+24&&r.bottom>h+24;bar.classList.toggle('is-yellow',!overHero&&!overSv);}
+      addEventListener('scroll',function(){if(!tick){tick=true;requestAnimationFrame(set);}},{passive:true});addEventListener('resize',set);set();})();
     // WORK FILTER LOGIC
     var filterBar = document.getElementById('workFilters');
     if (filterBar) {
