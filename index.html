@@ -1122,6 +1122,21 @@
   @media(max-width:900px){.packages{grid-template-columns:1fr 1fr;}.pkg:nth-of-type(2){border-right:1px solid var(--line,rgba(255,255,255,.1));}.pkg:nth-of-type(3),.pkg:nth-of-type(4){border-bottom:1px solid var(--line,rgba(255,255,255,.1));}}
   @media(max-width:560px){.packages{grid-template-columns:1fr;}.pkg{min-height:0;border-right:1px solid var(--line,rgba(255,255,255,.1));}.pkg:last-of-type{border-bottom:1px solid var(--line,rgba(255,255,255,.1));}}
 
+  /* packages v2: glass cards over the plate, price as the focal number */
+  .packages{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:72px;background:none;border:0;}
+  .pkg-head{background:none;padding:0 0 6px;color:var(--accent);font-size:11px;}
+  .pkg,.pkg:nth-of-type(n){position:relative;border:1px solid rgba(242,241,236,.09);border-radius:2px;background:rgba(13,13,12,.55);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);padding:26px 22px 24px;min-height:250px;transition:border-color .3s,transform .3s;}
+  .pkg::before{content:"";position:absolute;left:-1px;right:-1px;top:-1px;height:2px;background:var(--accent);transform:scaleX(.12);transform-origin:left;transition:transform .45s cubic-bezier(.2,.7,.2,1);}
+  .pkg:hover{border-color:rgba(240,224,0,.35);transform:translateY(-2px);}
+  .pkg:hover::before{transform:scaleX(1);}
+  .pkg-price{font-family:var(--body);font-size:28px;font-weight:700;letter-spacing:-.01em;line-height:1;color:var(--text);margin-top:14px;}
+  .pkg-price small{font-family:var(--mono);font-size:11px;font-weight:400;letter-spacing:.06em;color:var(--muted);}
+  .pkg-big .pkg-price{font-family:var(--mono);font-size:13px;font-weight:400;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);padding-top:14px;}
+  .pkg-note{background:none;padding:8px 0 0;}
+  @media(max-width:900px){.packages{grid-template-columns:1fr 1fr;}}
+  @media(max-width:560px){.packages{grid-template-columns:1fr;gap:10px;}.pkg,.pkg:nth-of-type(n){min-height:0;}}
+  @media(prefers-reduced-motion:reduce){.pkg,.pkg::before{transition:none;}}
+
 </style>
 </head>
 <body>
@@ -1524,18 +1539,18 @@
         <span class="pkg-n">01</span>
         <h3><span class="en">Mix &amp; Master</span><span class="zh" hidden>混音與母帶</span></h3>
         <p class="en">One song, mixed and mastered for release. Two revision rounds included.</p><p class="zh" hidden>單曲混音與母帶，交付可直接發行的檔案，含兩輪修改。</p>
-        <span class="pkg-price"><span class="en">From $450 / song</span><span class="zh" hidden>每首 $450 起</span></span>
+        <span class="pkg-price"><span class="en"><small>From</small> $450<small> / song</small></span><span class="zh" hidden><small>每首</small> $450<small> 起</small></span></span>
       </div>
       <div class="pkg">
         <span class="pkg-n">02</span>
         <h3><span class="en">Production</span><span class="zh" hidden>編曲製作</span></h3>
-        <p class="en">Your demo, arranged and fully produced — mix and master included.</p><p class="zh" hidden>從你的 Demo 出發，完整編曲製作，含混音與母帶。</p>
-        <span class="pkg-price"><span class="en">From $1,500 / song</span><span class="zh" hidden>每首 $1,500 起</span></span>
+        <p class="en">Your demo, arranged and fully produced, with mix and master included.</p><p class="zh" hidden>從你的 Demo 出發，完整編曲製作，含混音與母帶。</p>
+        <span class="pkg-price"><span class="en"><small>From</small> $1,500<small> / song</small></span><span class="zh" hidden><small>每首</small> $1,500<small> 起</small></span></span>
       </div>
       <div class="pkg pkg-big">
         <span class="pkg-n">03</span>
         <h3><span class="en">Demo to Release</span><span class="zh" hidden>從 Demo 到發行</span></h3>
-        <p class="en">Songwriting, production, vocalist casting, mix, master and release — one team, start to finish.</p><p class="zh" hidden>詞曲、製作、歌手選角、混音母帶與發行設定，同一個團隊從頭做到尾。</p>
+        <p class="en">Songwriting, production, vocalist casting, mix, master and release. One team, start to finish.</p><p class="zh" hidden>詞曲、製作、歌手選角、混音母帶與發行設定，同一個團隊從頭做到尾。</p>
         <span class="pkg-price"><span class="en">By quote</span><span class="zh" hidden>依案報價</span></span>
       </div>
       <div class="pkg pkg-big">
