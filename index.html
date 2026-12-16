@@ -1093,6 +1093,17 @@
   #work .standout .fest{text-transform:none;font-family:var(--body);font-size:13px;letter-spacing:.01em;line-height:1.6;}
   #work .track-list .t-extra .nw{white-space:nowrap !important;display:inline-block;}
 
+  /* work heads v2: stacked sound words as the headline, artist name as a quiet label */
+  #work .session-head .genre-tag{font-size:clamp(24px,2.3vw,34px);font-weight:600;line-height:1.08;letter-spacing:-.015em;margin:0 0 18px;}
+  #work .session-head .genre-tag{direction:ltr;text-align:left;align-self:stretch;}
+  #work .session-head .genre-tag .g{display:block;}
+  #work .session-head .genre-tag .g + .g{opacity:.78;}
+  #work .session-head .genre-tag .g + .g + .g{opacity:.56;}
+  #work .session.compact .session-head .genre-tag{font-size:clamp(20px,1.7vw,25px);margin-bottom:14px;}
+  #work .artist-name,#work .session.compact .artist-name{font-family:var(--body);font-weight:600;font-size:13px;line-height:1.5;letter-spacing:.16em;text-transform:uppercase;color:var(--text);margin-bottom:8px;}
+  #work .artist-name::before{content:"";display:inline-block;width:18px;height:1px;background:currentColor;opacity:.5;vertical-align:middle;margin-right:10px;}
+  #work .artist-name .cjk-alt{display:inline;font-size:12px;margin:0 0 0 8px;letter-spacing:.08em;}
+
 </style>
 </head>
 <body>
@@ -1171,8 +1182,8 @@
 <article id="project-eric-leo" class="session" data-cat="poprnb">
       <div class="session-head">
         <h3 class="artist-name">Eric Leo</h3>
-        <p class="genre-tag en">R&amp;B · Neo-Soul · Afrobeat</p>
-        <p class="genre-tag zh" hidden>R&amp;B · Neo-Soul · Afrobeat</p>
+        <p class="genre-tag en"><span class="g">R&amp;B</span><span class="g">Neo-Soul</span><span class="g">Afrobeat</span></p>
+        <p class="genre-tag zh" hidden><span class="g">R&amp;B</span><span class="g">Neo-Soul</span><span class="g">Afrobeat</span></p>
         <p class="credit en">Prod. <b>A8 in-house</b></p>
         <p class="credit zh" hidden>製作 · <b>A8 駐廠團隊</b></p>
       </div>
@@ -1201,8 +1212,8 @@
     <article id="project-wing" class="session compact" data-cat="electronic">
       <div class="session-head">
         <h3 class="artist-name">Wing</h3>
-        <p class="genre-tag en">Dubstep · EDM · Pop</p>
-        <p class="genre-tag zh" hidden>Dubstep · EDM · 流行</p>
+        <p class="genre-tag en"><span class="g">Dubstep</span><span class="g">EDM</span><span class="g">Pop</span></p>
+        <p class="genre-tag zh" hidden><span class="g">Dubstep</span><span class="g">EDM</span><span class="g">流行</span></p>
         <p class="credit en">In-house producer · A8</p>
         <p class="credit zh" hidden>駐廠製作人 · A8</p>
       </div>
@@ -1232,8 +1243,8 @@
     <article id="project-chantal-camus" class="session compact" data-cat="rock">
       <div class="session-head">
         <h3 class="artist-name">Chantal Camus</h3>
-        <p class="genre-tag en">Alt-Rock · Indie Rock</p>
-        <p class="genre-tag zh" hidden>另類搖滾 · 獨立搖滾</p>
+        <p class="genre-tag en"><span class="g">Alt-Rock</span><span class="g">Indie Rock</span></p>
+        <p class="genre-tag zh" hidden><span class="g">另類搖滾</span><span class="g">獨立搖滾</span></p>
         <p class="credit en">Prod. <b>A8 in-house</b></p>
         <p class="credit zh" hidden>製作 · <b>A8 駐廠團隊</b></p>
       </div>
@@ -1251,8 +1262,8 @@
     <article id="project-zekiizo" class="session" data-cat="poprnb electronic rock">
       <div class="session-head">
         <h3 class="artist-name">Zekiizo</h3>
-        <p class="genre-tag en">Hyperpop · Trance-Pop · Dance Trap</p>
-        <p class="genre-tag zh" hidden>Hyperpop · Trance-Pop · Dance Trap</p>
+        <p class="genre-tag en"><span class="g">Hyperpop</span><span class="g">Trance-Pop</span><span class="g">Dance Trap</span></p>
+        <p class="genre-tag zh" hidden><span class="g">Hyperpop</span><span class="g">Trance-Pop</span><span class="g">Dance Trap</span></p>
         <p class="credit en">Prod. <b>A8 in-house</b></p>
         <p class="credit zh" hidden>製作 · <b>A8 駐廠團隊</b></p>
       </div>
@@ -1288,8 +1299,8 @@
     <article id="project-wuthering-waves" class="session" data-cat="games">
       <div class="session-head">
         <h3 class="artist-name">Wuthering Waves <span class="cjk-alt">鳴潮</span></h3>
-        <p class="genre-tag en">Game Trailers · Cinematic · Electronic</p>
-        <p class="genre-tag zh" hidden>遊戲預告 · 電影感 · 電子</p>
+        <p class="genre-tag en"><span class="g">Game Trailers</span><span class="g">Cinematic</span><span class="g">Electronic</span></p>
+        <p class="genre-tag zh" hidden><span class="g">遊戲預告</span><span class="g">電影感</span><span class="g">電子</span></p>
       </div>
       <p class="standout en">Version and campaign trailer music.<span class="fest">Kuro Games<br>The Game Awards trailers · 2024 &amp; 2025</span></p>
       <p class="standout zh" hidden>版本與宣傳預告配樂。<span class="fest">庫洛遊戲<br>The Game Awards 預告 · 2024 與 2025</span></p>
@@ -1362,8 +1373,8 @@
     <article id="project-mr-love" class="session compact" data-cat="games">
       <div class="session-head">
         <h3 class="artist-name">Mr Love: Queen's Choice <span class="cjk-alt">戀與製作人</span></h3>
-        <p class="genre-tag en">Game Feature · Electronic · Pop</p>
-        <p class="genre-tag zh" hidden>遊戲資料片 · 電子 · 流行</p>
+        <p class="genre-tag en"><span class="g">Game Feature</span><span class="g">Electronic</span><span class="g">Pop</span></p>
+        <p class="genre-tag zh" hidden><span class="g">遊戲資料片</span><span class="g">電子</span><span class="g">流行</span></p>
       </div>
       <p class="standout en">Summer feature music for Papergames’ otome hit.</p>
       <p class="standout zh" hidden>為疊紙遊戲人氣乙女遊戲製作夏日資料片音樂。</p>
@@ -1383,8 +1394,8 @@
     <article id="project-idle-huntress" class="session compact" data-cat="games">
       <div class="session-head">
         <h3 class="artist-name">Idle Huntress <span class="cjk-alt">放置少女</span></h3>
-        <p class="genre-tag en">Game PV · Electronic · Cyberpunk</p>
-        <p class="genre-tag zh" hidden>遊戲 PV · 電子 · 賽博龐克</p>
+        <p class="genre-tag en"><span class="g">Game PV</span><span class="g">Electronic</span><span class="g">Cyberpunk</span></p>
+        <p class="genre-tag zh" hidden><span class="g">遊戲 PV</span><span class="g">電子</span><span class="g">賽博龐克</span></p>
       </div>
       <p class="standout en">Electronic score for the 9th-anniversary PV of the idle JRPG.</p>
       <p class="standout zh" hidden>為放置類 JRPG 九週年紀念 PV 製作電子配樂。</p>
@@ -1404,8 +1415,8 @@
     <article id="project-ash-valley" class="session film compact" data-cat="film">
       <div class="session-head">
         <h3 class="artist-name">Echoes of Ash Valley</h3>
-        <p class="genre-tag en">Immersive Film · Cinematic · Vocal</p>
-        <p class="genre-tag zh" hidden>沉浸式影像 · 電影感 · 人聲</p>
+        <p class="genre-tag en"><span class="g">Immersive Film</span><span class="g">Cinematic</span><span class="g">Vocal</span></p>
+        <p class="genre-tag zh" hidden><span class="g">沉浸式影像</span><span class="g">電影感</span><span class="g">人聲</span></p>
       </div>
       <p class="standout en">Score, lyrics and vocal writing for Shu Zhu's immersive sci-fi film.<span class="fest">Official Selection<br>Venice Immersive · La Biennale di Venezia<br>81st Venice International Film Festival, 2024</span></p>
       <p class="standout zh" hidden>為 Shu Zhu 導演的沉浸式科幻 VR 電影，創作配樂、歌詞與人聲。<span class="fest">正式入選<br>威尼斯影展沉浸式單元 · La Biennale di Venezia<br>第 81 屆威尼斯國際影展，2024</span></p>
@@ -1434,8 +1445,8 @@
     <article id="project-qi-xia" class="session" data-cat="experimental">
       <div class="session-head">
         <h3 class="artist-name">Qi Xia</h3>
-        <p class="genre-tag en">Experimental · Contemporary · Avant-Garde</p>
-        <p class="genre-tag zh" hidden>實驗 · 當代 · 前衛</p>
+        <p class="genre-tag en"><span class="g">Experimental</span><span class="g">Contemporary</span><span class="g">Avant-Garde</span></p>
+        <p class="genre-tag zh" hidden><span class="g">實驗</span><span class="g">當代</span><span class="g">前衛</span></p>
       </div>
       <p class="standout en">Odd samples, processed textures, open sound experiments.<span class="fest">New-music collaboration with composer Qi Xia<br>Conservatory roots · reaching toward film &amp; game scoring</span></p>
       <p class="standout zh" hidden>奇異的取樣、處理過的質感、開放的聲音實驗。<span class="fest">與作曲家 Qi Xia 的新音樂合作<br>學院作曲為根 · 延伸至影視與遊戲配樂</span></p>
